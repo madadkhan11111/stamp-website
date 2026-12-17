@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script>
+        /* Canonical URL guard: keep Google on one indexable URL per page */
+        (function () {
+            var host = location.hostname;
+            var path = location.pathname;
+            if (host === 'www.onlinestampdoc.com') {
+                location.replace('https://onlinestampdoc.com' + path + location.search + location.hash);
+                return;
+            }
+            if (host !== 'onlinestampdoc.com') return;
+            if (path === '/index.html' || path === '/index') {
+                location.replace('/' + location.search + location.hash);
+                return;
+            }
+            // GitHub Pages serves /page and /page.html as duplicates — force .html canonical
+            if (path.length > 1 && !path.endsWith('/') && path.indexOf('.') === -1) {
+                location.replace(path + '.html' + location.search + location.hash);
+            }
+        })();
+    </script>
+    <meta name="google-adsense-account" content="ca-pub-2509436669190309">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Add a Stamp to a PDF Online Free (No Upload) | Online Stamp Doc</title>
+    <meta name="description" content="Step-by-step: design a stamp and place it on a PDF in your browser. Free, no account, and the file is never uploaded.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://onlinestampdoc.com/guide-how-to-stamp-pdf.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Online Stamp Doc">
+    <meta property="og:title" content="How to Add a Stamp to a PDF Online Free (No Upload) | Online Stamp Doc">
+    <meta property="og:description" content="Step-by-step: design a stamp and place it on a PDF in your browser. Free, no account, and the file is never uploaded.">
+    <meta property="og:url" content="https://onlinestampdoc.com/guide-how-to-stamp-pdf.html">
+    <meta property="og:image" content="https://onlinestampdoc.com/og-stamp.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Online Stamp Doc — stamp PDFs privately in your browser">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Add a Stamp to a PDF Online Free (No Upload) | Online Stamp Doc">
+    <meta name="twitter:description" content="Step-by-step: design a stamp and place it on a PDF in your browser. Free, no account, and the file is never uploaded.">
+    <meta name="twitter:image" content="https://onlinestampdoc.com/og-stamp.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://onlinestampdoc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://onlinestampdoc.com/tools.html#stamp-guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to stamp a PDF",
+          "item": "https://onlinestampdoc.com/guide-how-to-stamp-pdf.html"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is it free to stamp a PDF here?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. There is no account, no credit pack, and no subscription. The site is supported by ads if you accept them. Essential only still lets you use the stamp tool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the PDF get uploaded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The browser reads the file, PDF.js draws the pages, and PDF-lib writes a new PDF in memory. The download is saved by your browser. We do not receive the document."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the PDF is password protected or larger than 10MB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The uploader states a 10MB maximum, and this site cannot remove a password. Split or unlock the file with software you trust, then stamp the result here. We do not offer an unlock tool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I stamp several pages differently?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can turn the same stamp on or off per page with “Stamp this page”. A different design on another page means exporting once, then opening that download and stamping again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the stamp a legal signature?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a graphic. Some everyday approvals are fine with a visual mark, and some filings require a specific e-sign product. If someone told you which product to use, use that. This guide does not make the stamp a qualified electronic signature."
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How to add a stamp to a PDF online, free, without uploading",
+      "description": "Step-by-step: design a stamp and place it on a PDF in your browser. Free, no account, and the file is never uploaded.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Organization",
+        "name": "Online Stamp Doc",
+        "url": "https://onlinestampdoc.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Online Stamp Doc",
+        "url": "https://onlinestampdoc.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://onlinestampdoc.com/favicon.svg"
+        }
+      },
+      "image": [
+        "https://onlinestampdoc.com/og-stamp.png"
+      ],
+      "mainEntityOfPage": "https://onlinestampdoc.com/guide-how-to-stamp-pdf.html"
+    }
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="styles.css?v=20261217a">
+    <script src="ads-consent.js?v=20261217a"></script>
+</head>
+<body class="guide-page">
+    <header class="app-header">
+        <a href="/" class="logo" style="text-decoration: none;">
+            <i class="fa-solid fa-stamp"></i>
+            <span>Online Stamp Doc</span>
+        </a>
+    </header>
+    <main class="app-main">
+        <article class="page-content">
+            <nav class="guide-crumbs" aria-label="Breadcrumb">
+                <a href="/">Home</a> / <a href="tools.html#stamp-guides">Guides</a> / <span>How to stamp a PDF</span>
+            </nav>
+            <h1>How to add a stamp to a PDF online, free, without uploading</h1>
+            <p class="guide-meta"><span>Updated December 2026</span><span>Online Stamp Doc</span></p>
+
+            <p>You can add a stamp to a PDF without sending the file to a website. On Online Stamp Doc the Stamp Maker draws the seal in the page, you drop the PDF onto the next step, you drag the mark, and you export a new PDF. The work uses PDF.js to show the pages and PDF-lib to write the stamp into the document, both inside the tab you already have open. There is no account. This is the full sequence, including the limits that surprise people: one design per export, a 10MB cap, no password removal, and a sample date that will stay in the file if you do not change it.</p>
+            <p>If you already know the job, jump to a shorter page: <a href="company-stamp-maker.html">company seals</a>, <a href="approved-paid-stamp.html">APPROVED and PAID</a>, <a href="invoice-stamp-maker.html">invoices</a>, <a href="confidential-draft-stamp.html">CONFIDENTIAL and DRAFT</a>, or <a href="notary-official-seal-maker.html">circular seal templates</a> (visual only, not a notary commission). This guide is the shared path underneath those pages.</p>
+
+            <h2>Before you open the file</h2>
+            <p>Use a current version of Chrome, Edge, Firefox, or Safari. The page needs JavaScript. Phones work: the layout stacks, and you can drag with a finger. A laptop is easier when the PDF is dense. Close the extra tabs if the device is low on memory, because the PDF is held in this tab, not on a server that can absorb the weight for you.</p>
+            <p>Keep an unmarked copy of the PDF somewhere you control. Export writes a new file. It does not edit the original in place, but it is still wise to preserve the clean version. Do not use this flow for a PDF that asks for an owner password. We cannot unlock it, and we will not ask you to upload it so someone else can try.</p>
+
+            <h2>Step 1 — Design the stamp</h2>
+            <ol>
+                <li>Open the <a href="/#tool">Stamp Maker</a>. The first heading is “Choose stamp type”. Circular seal is selected already. Rectangle, Address stamp, and Signature are the other quick types. More shapes (rounded, oval, diamond, triangle, hexagon, star) sit under More options.</li>
+                <li>Either tap a ready-made word — PAID, APPROVED, CONFIDENTIAL, URGENT, RECEIVED, COPY, DRAFT, or VOID — or type your own. On a circle the center word allows 15 characters, the ring is one line, and Date / bottom allows 20 characters. A rectangle has top, main, and bottom lines of 30 characters. An address stamp has five lines for a company block.</li>
+                <li>Set the ink. Red, blue, royal blue, black, teal, and purple are the presets, or use the color picker. The preview canvas updates while you type. Read the date line. A fresh circular stamp shows a sample date until you replace it.</li>
+                <li>Open More options only for border thickness, opacity, Realistic ink effect, a center logo (PNG, JPEG, or SVG; transparent PNG is the one that behaves), font (Outfit, Arial, Times New Roman, Courier New), or Save / load presets. Presets are stored in this browser, not in an account.</li>
+                <li>Save PNG if you want the artwork alone. Click Next: Stamp Document if you are ready to mark a file. The button label is exactly that.</li>
+            </ol>
+
+            <h2>Step 2 — Put it on the PDF</h2>
+            <ol>
+                <li>The next screen says Upload Document. Drag a PDF, JPG, or PNG, or click Select PDF file. The note on the drop zone says the max is 10MB. If nothing happens, the file is probably larger than that or it is a type the input does not accept.</li>
+                <li>When the page appears, drag the stamp. The corner handle resizes it. The rotate handle, the toolbar rotate buttons, or scrolling while the pointer is over the stamp turns it. Zoom if you need to see a small box on a form.</li>
+                <li>Multi-page PDFs show “Page 1 of N” and a switch, “Stamp this page”. Turn the switch off on pages that should remain clean. You cannot assign a different wording to page 2 in the same export. Export, then open the download and stamp again if you need a second design.</li>
+                <li>Look for collisions: totals, signatures, QR codes, page numbers, and bank details. Move the stamp until those are clear. Opacity belongs back in More options, so if the ink is too strong, use Back to Create Stamp, lower it, and return.</li>
+                <li>Click Export Stamped Document. The browser saves the new PDF. Open that download in a viewer and check the page you cared about before you send it to anyone. Then close the tab. The working copy is discarded with the tab. We never had a copy to delete.</li>
+            </ol>
+            <p>JPG and PNG follow the same drag-and-export pattern. The result is a stamped image rather than a PDF. To turn photos into a PDF first, use <a href="image-to-pdf.html">Image to PDF</a> or <a href="jpg-to-pdf.html">JPG to PDF</a>, then stamp.</p>
+
+            <h2>When a different tool is the real answer</h2>
+            <p>A stamp is a graphic you designed. A sentence you want in normal type is <a href="add-text-pdf.html">Add Text to PDF</a>. A word repeated faintly on every page is <a href="watermark-pdf.html">PDF watermark</a>. A drawn signature without a circular ring is <a href="sign-pdf.html">Sign PDF</a>. A round RECEIVED seal as a PNG, with no document yet, is <a href="date-stamp.html">Date Stamp</a>. Black bars over text are <a href="redact-pdf.html">Redact PDF</a>. Filling boxes that are already form fields is <a href="fill-pdf.html">Fill PDF Form</a>. Using the stamp tool for those jobs is slower and the result looks wrong.</p>
+            <p>None of these send the file to Online Stamp Doc. The <a href="guide-security.html">security guide</a> explains why that is also a limitation: we cannot recover a file you closed, we cannot OCR a photograph of a page, and we cannot promise a government office will accept the result. The <a href="about.html">about page</a> describes how the libraries are used and how to reach a person.</p>
+
+            <h2>If something looks wrong</h2>
+            <ul>
+                <li>The ring says the sample slogan. Go back and edit Ring text. The template buttons fill in example wording on purpose.</li>
+                <li>The stamp is missing on page 2. “Stamp this page” was off, or you exported before you moved to that page and turned it on.</li>
+                <li>The download is the original. Confirm you clicked Export Stamped Document and that the browser did not open an older file from the downloads list.</li>
+                <li>The tab gets slow. The PDF is near 10MB or the device is out of memory. Stamp a smaller export, or close other tabs. We will not take the file server-side to “do it for you”.</li>
+                <li>You need a notary. A circle of text is not a notarization. Read the <a href="notary-official-seal-maker.html">seal template page</a> before you put a public title on the ring.</li>
+            </ul>
+            <p>If the tool itself fails, email <a href="mailto:support@onlinestampdoc.com">support@onlinestampdoc.com</a> with the browser, the file type, and the step where it stopped. Do not attach the PDF. Include whether the file is under 10MB and whether it asks for a password. Those two facts explain most of the reports we can actually answer.</p>
+
+            <section class="guide-faq" id="faq" aria-labelledby="faq-heading">
+                <h2 id="faq-heading">Questions people ask</h2>
+                <h3>Is it free to stamp a PDF here?</h3>
+                <p>Yes. There is no account, no credit pack, and no subscription. The site is supported by ads if you accept them. Essential only still lets you use the stamp tool.</p>
+                <h3>Does the PDF get uploaded?</h3>
+                <p>No. The browser reads the file, PDF.js draws the pages, and PDF-lib writes a new PDF in memory. The download is saved by your browser. We do not receive the document.</p>
+                <h3>What if the PDF is password protected or larger than 10MB?</h3>
+                <p>The uploader states a 10MB maximum, and this site cannot remove a password. Split or unlock the file with software you trust, then stamp the result here. We do not offer an unlock tool.</p>
+                <h3>Can I stamp several pages differently?</h3>
+                <p>You can turn the same stamp on or off per page with “Stamp this page”. A different design on another page means exporting once, then opening that download and stamping again.</p>
+                <h3>Is the stamp a legal signature?</h3>
+                <p>It is a graphic. Some everyday approvals are fine with a visual mark, and some filings require a specific e-sign product. If someone told you which product to use, use that. This guide does not make the stamp a qualified electronic signature.</p>
+            </section>
+            <section class="guide-cta" aria-label="Open the stamp maker">
+                <h2>Stamp a PDF in this browser</h2>
+                <p>The steps below are the Stamp Maker on the homepage. Open it and keep the file on this device.</p>
+                <div class="guide-cta-actions">
+                    <a href="/#tool" class="primary-btn">Open the Stamp Maker</a>
+                    <a href="tools.html" class="secondary-btn">All tools</a>
+                </div>
+            </section>
+            <h2>Related guides</h2>
+            <div class="usecase-grid">
+                    <a class="usecase-card" href="company-stamp-maker.html"><h3>Company stamp</h3><p>Circular seals, rectangles, and address blocks.</p></a>
+                    <a class="usecase-card" href="approved-paid-stamp.html"><h3>APPROVED and PAID</h3><p>The one-tap status words and where to put them.</p></a>
+                    <a class="usecase-card" href="invoice-stamp-maker.html"><h3>Invoice stamps</h3><p>PAID or DUE without covering the amount.</p></a>
+                    <a class="usecase-card" href="guide-security.html"><h3>Security guide</h3><p>What “no upload” actually means.</p></a>
+            </div>
+        </article>
+    </main>
+    <footer class="app-footer">
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="/" class="logo">
+                        <i class="fa-solid fa-stamp"></i>
+                        <span>Online Stamp Doc</span>
+                    </a>
+                    <p>Stamp and edit PDFs in your browser. Private — files never leave your device.</p>
+                </div>
+                <nav class="footer-nav-col" aria-label="Popular tools">
+                    <h4>Popular tools</h4>
+                    <ul>
+                        <li><a href="tools.html">All Tools</a></li>
+                        <li><a href="/">Stamp Maker</a></li>
+                        <li><a href="compress-pdf.html">Compress PDF</a></li>
+                        <li><a href="merge-pdf.html">Merge PDF</a></li>
+                        <li><a href="pdf-to-jpg.html">PDF to JPG</a></li>
+                        <li><a href="sign-pdf.html">Sign PDF</a></li>
+                        <li><a href="add-text-pdf.html">Add Text to PDF</a></li>
+                        <li><a href="compress-image-kb.html">Compress to 20KB</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Company">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Guides">
+                    <h4>Guides</h4>
+                    <ul>
+                        <li><a href="guide-how-to-stamp-pdf.html">How to stamp a PDF</a></li>
+                        <li><a href="company-stamp-maker.html">Company stamp</a></li>
+                        <li><a href="approved-paid-stamp.html">Approved &amp; paid</a></li>
+                        <li><a href="invoice-stamp-maker.html">Invoice stamps</a></li>
+                        <li><a href="notary-official-seal-maker.html">Official seals</a></li>
+                        <li><a href="confidential-draft-stamp.html">Confidential &amp; draft</a></li>
+                        <li><a href="guide-business-stamps.html">Business stamps</a></li>
+                        <li><a href="guide-security.html">Security</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Legal">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><button type="button" class="cookie-settings-link" id="footer-cookie-settings">Cookie settings</button></li>
+                    </ul>
+                </nav>
+            </div>
+            <p class="footer-copy">&copy; 2026 Online Stamp Doc</p>
+        </div>
+    </footer>
+</body>
+</html>
