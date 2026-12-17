@@ -163,10 +163,14 @@
                 '</div></div>';
             document.body.appendChild(existing);
         }
-        setTimeout(function () {
+        var reveal = function () {
             existing.classList.add('show');
             document.body.classList.add('cookie-visible');
-        }, 400);
+        };
+        /* Stay off-screen until after load so the hero headline, not this banner, is LCP. */
+        var revealLater = function () { setTimeout(reveal, 1500); };
+        if (document.readyState === 'complete') revealLater();
+        else window.addEventListener('load', revealLater);
         var accept = document.getElementById('accept-cookies');
         var reject = document.getElementById('reject-cookies');
         if (accept) accept.onclick = function () {

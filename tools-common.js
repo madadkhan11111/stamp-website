@@ -403,6 +403,12 @@ function toolEnsureSearch() {
 
 document.addEventListener('DOMContentLoaded', () => {
     toolEnhanceDropZone();
+    if (document.querySelector('.tool-guide') && document.querySelector('.related-tools')) {
+        document.body.setAttribute('data-publisher-content', 'ready');
+        if (window.osdNotifyPublisherContent) window.osdNotifyPublisherContent();
+        toolEnsureSearch();
+        return;
+    }
     toolLoadGuides(function () {
         toolInjectGuide();
         toolInjectRelated();
