@@ -8,6 +8,7 @@
 const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
+const { apply: applyStaticSeo, wordCount, TOOL_FILES } = require('./apply-static-seo');
 
 const OUT = 'site';
 const GA_ID = 'G-6480BRFSHY';
@@ -173,10 +174,11 @@ const STATIC_FILES = [
     'sitemap.xml',
     'ads.txt',
     'ads-consent.js',
-    'CNAME',
-    '_headers',
-    '_redirects'
+    'og-image.png',
+    'CNAME'
 ];
+
+const FORBIDDEN_OUTPUT = /(madadkhan|README\.md|build-site\.js|deploy-gitless\.js|apply-static-seo\.js|tool-page-copy\.js|package\.json|package-lock\.json|^_headers$|^_redirects$|^_config\.yml$|\.md$)/i;
 
 function ensureExists(file) {
     if (!fs.existsSync(file)) {
@@ -447,6 +449,7 @@ function verifyBuiltSite() {
     console.log(`Site checks passed (${STATIC_FILES.filter((f) => f.endsWith('.html')).length} HTML pages, GA4 deferred, landing pages linked).`);
 }
 
+applyStaticSeo();
 writeSitemap();
 
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -483,4 +486,46 @@ fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
 
 verifyBuiltSite();
 
-console.log(`Build complete: ${OUT}/ (${(totalBytes / 1024).toFixed(1)} KB)`);
+const deployed = fs.readdirSync(OUT);
+const junk = deployed.filter((name) => FORBIDDEN_OUTPUT.test(name));
+if (junk.length) {
+    throw new Error('Refusing to deploy non-site files: ' + junk.join(', '));
+}
+
+for (const file of TOOL_FILES) {
+    const html = fs.readFileSync(path.join(OUT, file), 'utf8');
+    const words = wordCount(html);
+    const guides = (html.match(/class="tool-guide"/g) || []).length;
+    const related = (html.match(/class="related-tools"/g) || []).length;
+    const footers = (html.match(/class="app-footer"/g) || []).length;
+    if (guides !== 1 || related !== 1 || footers !== 1) {
+        throw new Error(`${file} has guides=${guides} related=${related} footers=${footers}`);
+    }
+    if (words < 400) throw new Error(`${file} static word count is only ${words}`);
+    if (!html.includes('tools-common.js') || !html.includes(file.replace('.html', '.js'))) {
+        throw new Error(`${file} is missing its scripts`);
+    }
+    if (!html.includes(`href="https://onlinestampdoc.com/${file}"`)) {
+        throw new Error(`${file} canonical changed or missing`);
+    }
+    const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+    if (!blocks.length) throw new Error(`${file} missing JSON-LD`);
+    let sawApp = false;
+    let sawFaq = false;
+    let sawCrumb = false;
+    blocks.forEach((match) => {
+        const data = JSON.parse(match[1]);
+        const graph = data['@graph'] || [data];
+        graph.forEach((node) => {
+            const type = [].concat(node['@type'] || []);
+            if (type.includes('WebApplication') && type.includes('SoftwareApplication')) sawApp = true;
+            if (type.includes('FAQPage')) sawFaq = true;
+            if (type.includes('BreadcrumbList')) sawCrumb = true;
+        });
+    });
+    if (!sawApp || !sawFaq || !sawCrumb) {
+        throw new Error(`${file} JSON-LD missing WebApplication/FAQPage/BreadcrumbList`);
+    }
+}
+
+console.log(`Build complete: ${OUT}/ (${(totalBytes / 1024).toFixed(1)} KB, ${deployed.length} files)`);
