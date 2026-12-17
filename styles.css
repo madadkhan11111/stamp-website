@@ -1525,6 +1525,9 @@ input:checked+.slider:before {
     flex-grow: 1;
     overflow: auto;
     position: relative;
+    max-width: 100%;
+    overscroll-behavior: contain;
+    touch-action: pan-x pan-y;
     padding: 2rem;
     background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><rect width="10" height="10" fill="rgba(128,128,128,0.05)"/><rect x="10" y="10" width="10" height="10" fill="rgba(128,128,128,0.05)"/></svg>');
     display: flex;
@@ -1539,7 +1542,7 @@ input:checked+.slider:before {
     background: white;
     /* Documents are usually white */
     transition: transform 0.2s ease-out;
-    transform-origin: top center;
+    transform-origin: top left;
 }
 
 /* The physical canvas where PDF or Image is rendered */
@@ -3185,6 +3188,9 @@ body.cookie-visible {
 html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
+    overflow-x: hidden;
+    max-width: 100%;
+    touch-action: manipulation;
 }
 
 /* Prefer larger tap targets on coarse pointers */
@@ -3708,10 +3714,27 @@ body {
         width: auto;
     }
 
-    input,
+    input[type="text"],
+    input[type="search"],
+    input[type="email"],
+    input[type="number"],
+    input[type="tel"],
+    input[type="url"],
+    input[type="password"],
     select,
     textarea {
-        font-size: 16px;
+        font-size: 16px !important;
+    }
+
+    .workspace-area,
+    .document-viewer-wrapper,
+    #step-2 {
+        max-width: 100%;
+    }
+
+    .zoom-controls .icon-btn {
+        width: 44px;
+        height: 44px;
     }
 
     .easy-controls > .controls-sticky-actions,

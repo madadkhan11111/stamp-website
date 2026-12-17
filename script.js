@@ -994,8 +994,9 @@ document.addEventListener('DOMContentLoaded', () => {
     function setContainerSize(w, h) {
         // Find best fit zoom scale initially
         const wrapper = UI.doc.viewerWrapper;
-        const padX = 64; // matches .document-viewer-wrapper padding (2rem * 2)
-        const padY = 64;
+        const cs = window.getComputedStyle(wrapper);
+        const padX = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
+        const padY = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
         const wrapperW = Math.max(120, wrapper.clientWidth - padX);
         const wrapperH = Math.max(120, wrapper.clientHeight - padY);
         
@@ -1025,7 +1026,21 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function applyZoom() {
-        UI.doc.container.style.transform = `scale(${state.document.zoom})`;
+        const box = UI.doc.container;
+        const z = state.document.zoom || 1;
+        const w = state.document.originalWidth;
+        const h = state.document.originalHeight;
+        // Scale from the top-left and shrink the layout box to the visual size.
+        // A full-size canvas with only a CSS transform stays wider than a phone
+        // and makes the browser zoom the whole page.
+        box.style.transformOrigin = 'top left';
+        box.style.transform = `scale(${z})`;
+        if (w && h) {
+            box.style.width = `${w}px`;
+            box.style.height = `${h}px`;
+            box.style.marginRight = `${w * (z - 1)}px`;
+            box.style.marginBottom = `${h * (z - 1)}px`;
+        }
     }
 
     function updateRotation(delta) {

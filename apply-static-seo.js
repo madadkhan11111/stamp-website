@@ -12,8 +12,8 @@ const vm = require('vm');
 const COPY = require('./tool-page-copy.js');
 const SITE = 'https://onlinestampdoc.com';
 const OG_IMAGE = SITE + '/og-image.png';
-const CSS_VERSION = '20261218a';
-const ASSET_VERSION = '20261218a';
+const CSS_VERSION = '20261218b';
+const ASSET_VERSION = '20261218b';
 
 const LINKS = [
     { href: '/', label: 'Stamp Maker' },
@@ -631,6 +631,10 @@ function applyFile(file, guides) {
     let html = fs.readFileSync(full, 'utf8');
     const canonical = attr(html, /<link rel="canonical" href="([^"]+)"/);
     html = bumpAssetVersions(html);
+    html = html.replace(
+        /<meta name="viewport" content="[^"]*">/,
+        '<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, viewport-fit=cover">'
+    );
     html = ensureMetaDescription(html, file);
     html = nonBlockingFonts(html);
     html = deferScript(html, 'ads-consent.js');
