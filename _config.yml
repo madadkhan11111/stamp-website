@@ -1,0 +1,21 @@
+# Used only if GitHub Pages builds this branch with Jekyll.
+# The production deploy is the GitHub Actions workflow, which publishes site/ and does not use this file.
+exclude:
+  - README.md
+  - build-site.js
+  - deploy-gitless.js
+  - apply-static-seo.js
+  - tool-page-copy.js
+  - package.json
+  - package-lock.json
+  - node_modules
+  - site
+  - _headers
+  - _redirects
+  - styles-madadkhan.css
+  - script-madadkhan.js
+  - index-madadkhan.html
+  - about-madadkhan.html
+  - contact-madadkhan.html
+  - privacy-madadkhan.html
+  - terms-madadkhan.html

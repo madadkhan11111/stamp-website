@@ -7,7 +7,15 @@ Allow: /
 User-agent: *
 Allow: /
 
-# Draft / backup pages must not be indexed
+# Draft / backup pages and repo files must not be indexed
 Disallow: /*madadkhan*
+Disallow: /README.md
+Disallow: /build-site.js
+Disallow: /deploy-gitless.js
+Disallow: /apply-static-seo.js
+Disallow: /tool-page-copy.js
+Disallow: /package.json
+Disallow: /_headers
+Disallow: /_redirects
 
 Sitemap: https://onlinestampdoc.com/sitemap.xml

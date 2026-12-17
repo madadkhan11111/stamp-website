@@ -160,7 +160,9 @@
 }
 
 .tool-guide ol,
-.tools-guide ol {
+.tools-guide ol,
+.tool-guide ul,
+.tools-guide ul {
     margin: 0 0 0.85rem 1.15rem;
 }
 

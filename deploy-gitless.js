@@ -17,6 +17,10 @@
  *      OR set the token directly below:  const TOKEN = "ghp_xxx"
  *
  *   4. Run:  node deploy-gitless.js
+ *
+ * GitHub Pages production deploys are the Actions workflow, which publishes
+ * only the built site/ folder. This script updates repository source files.
+ * It skips backup pages, the README, and build/deploy scripts.
  */
 
 const fs = require("fs");
@@ -33,9 +37,11 @@ const TOKEN = process.env.GITHUB_TOKEN || "";  // <-- paste token here as last r
 /* ----------------------------------------------------------------- */
 
 const FILES_TO_SKIP = new Set([
-  ".git", "node_modules", ".trae",
+  ".git", "node_modules", ".trae", "site",
   "deploy.js", "deploy-gitless.js",
+  "build-site.js", "apply-static-seo.js", "tool-page-copy.js",
   "package.json", "package-lock.json",
+  "README.md", "_headers", "_redirects", "_config.yml",
 ]);
 
 const BINARY_EXT = new Set([
@@ -48,6 +54,7 @@ function walk(dir, root = dir, out = []) {
   for (const name of fs.readdirSync(dir)) {
     if (FILES_TO_SKIP.has(name)) continue;
     if (name.startsWith(".")) continue;
+    if (name.toLowerCase().includes("madadkhan")) continue;
     const full = path.join(dir, name);
     const rel  = path.relative(root, full).replace(/\\/g, "/");
     const st = fs.statSync(full);
