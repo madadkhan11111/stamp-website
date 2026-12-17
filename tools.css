@@ -530,6 +530,34 @@
     }
 }
 
+.related-guides {
+    max-width: 1100px;
+    margin: 0 auto 2rem;
+    padding: 0 1.5rem;
+}
+
+.related-guides h2 {
+    font-size: 1.15rem;
+    margin-bottom: 0.85rem;
+}
+
+.usecase-band {
+    max-width: 1100px;
+    margin: 0.25rem auto 1.75rem;
+    padding: 0 1.25rem;
+}
+
+.usecase-band h2 {
+    font-size: 1.35rem;
+    margin-bottom: 0.35rem;
+}
+
+.usecase-band > p {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    max-width: 68ch;
+}
+
 @media (max-width: 480px) {
     .tools-grid {
         grid-template-columns: 1fr;

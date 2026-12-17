@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script>
+        /* Canonical URL guard: keep Google on one indexable URL per page */
+        (function () {
+            var host = location.hostname;
+            var path = location.pathname;
+            if (host === 'www.onlinestampdoc.com') {
+                location.replace('https://onlinestampdoc.com' + path + location.search + location.hash);
+                return;
+            }
+            if (host !== 'onlinestampdoc.com') return;
+            if (path === '/index.html' || path === '/index') {
+                location.replace('/' + location.search + location.hash);
+                return;
+            }
+            // GitHub Pages serves /page and /page.html as duplicates — force .html canonical
+            if (path.length > 1 && !path.endsWith('/') && path.indexOf('.') === -1) {
+                location.replace(path + '.html' + location.search + location.hash);
+            }
+        })();
+    </script>
+    <meta name="google-adsense-account" content="ca-pub-2509436669190309">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Stamp Maker – PAID, DUE, or Company Seal | Online Stamp Doc</title>
+    <meta name="description" content="Mark an invoice PDF as PAID, DUE, or with your company seal in the browser. Private, free, and the invoice never uploads.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://onlinestampdoc.com/invoice-stamp-maker.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Online Stamp Doc">
+    <meta property="og:title" content="Invoice Stamp Maker – PAID, DUE, or Company Seal | Online Stamp Doc">
+    <meta property="og:description" content="Mark an invoice PDF as PAID, DUE, or with your company seal in the browser. Private, free, and the invoice never uploads.">
+    <meta property="og:url" content="https://onlinestampdoc.com/invoice-stamp-maker.html">
+    <meta property="og:image" content="https://onlinestampdoc.com/og-stamp.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Online Stamp Doc — stamp PDFs privately in your browser">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Invoice Stamp Maker – PAID, DUE, or Company Seal | Online Stamp Doc">
+    <meta name="twitter:description" content="Mark an invoice PDF as PAID, DUE, or with your company seal in the browser. Private, free, and the invoice never uploads.">
+    <meta name="twitter:image" content="https://onlinestampdoc.com/og-stamp.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://onlinestampdoc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://onlinestampdoc.com/tools.html#stamp-guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Invoice stamps",
+          "item": "https://onlinestampdoc.com/invoice-stamp-maker.html"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I stamp DUE if it is not a button?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. PAID is a template. DUE is typed into the center word (15 characters) or the rectangle main line (30 characters). PARTIAL and the amount fit on the rectangle’s three lines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will stamping PAID record the payment in my accounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The mark is visual. Your ledger, bank, or payment app is still where payment is recorded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one download include both the company seal and PAID?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in one pass. The page shows one stamp design. Export the seal, open that PDF, then add PAID and export again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The invoice is a photo of paper. Can I still stamp it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. JPG and PNG open in the same Stamp Maker. You will not get live text; you get the picture with a stamp on it. A fillable PDF with real fields is a different job: use Fill PDF Form."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to stamp a file that shows bank details?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The file is processed in your browser and is not uploaded to us. You should still avoid covering the account number, and you should not email the invoice to support."
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Invoice Stamp Maker",
+      "url": "https://onlinestampdoc.com/invoice-stamp-maker.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "browserRequirements": "Requires a modern browser with JavaScript. Files are processed on the device.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Mark an invoice PDF as PAID, DUE, or with your company seal in the browser. Private, free, and the invoice never uploads.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Online Stamp Doc",
+        "url": "https://onlinestampdoc.com/"
+      }
+    }
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="styles.css?v=20261217a">
+    <script src="ads-consent.js?v=20261217a" defer></script>
+</head>
+<body class="guide-page">
+    <header class="app-header">
+        <a href="/" class="logo" style="text-decoration: none;">
+            <i class="fa-solid fa-stamp"></i>
+            <span>Online Stamp Doc</span>
+        </a>
+    </header>
+    <main class="app-main">
+        <article class="page-content">
+            <nav class="guide-crumbs" aria-label="Breadcrumb">
+                <a href="/">Home</a> / <a href="tools.html#stamp-guides">Guides</a> / <span>Invoice stamps</span>
+            </nav>
+            <h1>Stamp invoices as PAID, DUE, or with a company seal</h1>
+            <p class="guide-meta"><span>Updated December 2026</span><span>Online Stamp Doc</span></p>
+
+            <p>An invoice is a small page with a large argument on it: has this been paid, is it still due, and which business issued it? A stamp answers the first two at a glance and can carry the third if you add a company mark. This guide is only about that job. It uses the free Stamp Maker on Online Stamp Doc, which draws the stamp and writes it into the PDF inside your browser. The invoice is not uploaded, and you do not need an account.</p>
+            <p>The ready-made word for a settled bill is PAID. DUE is not a button; you type it. A company seal is a different design and a second export. Placement matters more on an invoice than on a blank cover page, because the total, the tax line, the due date, and the bank details all have to stay readable. If you want every status word compared side by side, use the <a href="approved-paid-stamp.html">APPROVED, PAID, RECEIVED, and CONFIDENTIAL guide</a>. For the seal layout itself, use the <a href="company-stamp-maker.html">company stamp maker</a>.</p>
+
+            <h2>Decide what the stamp is claiming</h2>
+            <ul>
+                <li><strong>PAID</strong> means you are telling the next reader the bill is settled. Put the date you were paid, or the date you marked it, on the bottom line. Do not use PAID as a wish. The graphic will not check a bank feed.</li>
+                <li><strong>DUE</strong> is a reminder, useful on a copy you are about to send again. Type DUE as the center word. If you need “DUE 14 APR” the date line under a circular stamp holds 20 characters, which is enough.</li>
+                <li><strong>PARTIAL</strong> is clearer as a rectangle: top line PARTIAL, main line the amount received, bottom line the date. The rectangle main line allows 30 characters.</li>
+                <li><strong>VOID</strong> is for a bill you do not want paid. The template exists. Put it where it crosses the total only if you truly want that number hard to read. Otherwise park it in the margin and keep the figures visible so your own records still make sense.</li>
+                <li><strong>Company seal or address block</strong> identifies the issuer. It is not a substitute for the status word. Readers who see only a round logo still have to hunt for whether the bill was paid.</li>
+            </ul>
+
+            <h2>Stamp a PAID or DUE invoice</h2>
+            <ol>
+                <li>Open the <a href="/#tool">Stamp Maker</a>. Tap PAID, or choose Circular seal and replace the center word with DUE. Delete sample ring text that says “AUTHORIZED SIGNATURE • OFFICIAL •” if that sentence is nonsense on a bill. A short ring with the business name, or an empty ring, is calmer.</li>
+                <li>Set the date line to the payment date or the date you are marking the copy. The sample date on a new circular stamp is easy to leave in by mistake. Read it before you export.</li>
+                <li>Use red for PAID or VOID. Use blue or black for DUE or a company identifier so it is not confused with an alarm. Presets include red, blue, royal blue, black, teal, and purple.</li>
+                <li>Click Next: Stamp Document. Drop the invoice PDF, or a JPG or PNG photo of it. The uploader limit is 10MB. If the PDF asks for a password, this tool cannot open it.</li>
+                <li>Drag the stamp into white space: beside the grand total, in the footer, or in a box labeled office use. Keep it off the account number, the IBAN, the QR payment code, and the line that states the amount due. Shrink it with the corner handle until the word is readable and the digits are untouched.</li>
+                <li>If the invoice is several pages, stamp the summary page and switch “Stamp this page” off on terms and conditions that do not need a red word repeated. Export Stamped Document and save the file next to the unmarked original. Keep the original if you might need a clean copy later. The tool does not store one for you.</li>
+            </ol>
+            <p>A second mark means a second pass. Export the company seal first if the PDF you received has no logo, then open your download and add PAID. Doing it in that order leaves the status word on top in your own mind, and you can still see whether the seal collided with the total before you add the red word.</p>
+
+            <h2>A company mark on the same bill</h2>
+            <p>Circular seals fit a short trading name. The center word allows 15 characters, so “NORTHWIND LTD” fits and a long registered name often does not. The address stamp type is built for this: company name, street, area, city, and phone, each on its own line. That block belongs in a corner, like a rubber stamp on a letter, not across the item table. The <a href="company-stamp-maker.html">company stamp page</a> walks through logo files, presets, and the character limits in more detail.</p>
+            <p>If you only need a round date seal as a PNG — for example to drop into a spreadsheet later — the <a href="date-stamp.html">date stamp tool</a> has RECEIVED, PAID, APPROVED, and FILED buttons and downloads the image without opening the invoice at all.</p>
+
+            <h2>After the stamp</h2>
+            <p>A month of one-page invoices can be joined with <a href="merge-pdf.html">Merge PDF</a> once each file is marked. Merge runs in the browser as well. If the stamped PDF is heavy because it started as a scan, <a href="compress-pdf.html">Compress PDF</a> can bring it down for email. Compression is lossy on images; check that the stamp and the total are still legible after you compress.</p>
+            <p>Do not use <a href="fill-pdf.html">Fill PDF Form</a> to fake a PAID stamp. That tool types into real form fields. A scanned bill has no fields. <a href="add-text-pdf.html">Add Text to PDF</a> can place “Paid 2 March, ref 441” as a normal line when you want a sentence instead of a seal.</p>
+            <p>Stamping does not send the invoice to your bookkeeping software, and it does not hide bank details from someone you later forward the file to. CONFIDENTIAL in the corner is only a reminder; redaction is a different tool. If you are unsure whether a browser-only tool is appropriate for a particular client file, read the <a href="guide-security.html">security guide</a>. Tool questions go to <a href="mailto:support@onlinestampdoc.com">support@onlinestampdoc.com</a> without the invoice attached.</p>
+
+            <section class="guide-faq" id="faq" aria-labelledby="faq-heading">
+                <h2 id="faq-heading">Questions people ask</h2>
+                <h3>Can I stamp DUE if it is not a button?</h3>
+                <p>Yes. PAID is a template. DUE is typed into the center word (15 characters) or the rectangle main line (30 characters). PARTIAL and the amount fit on the rectangle’s three lines.</p>
+                <h3>Will stamping PAID record the payment in my accounts?</h3>
+                <p>No. The mark is visual. Your ledger, bank, or payment app is still where payment is recorded.</p>
+                <h3>Can one download include both the company seal and PAID?</h3>
+                <p>Not in one pass. The page shows one stamp design. Export the seal, open that PDF, then add PAID and export again.</p>
+                <h3>The invoice is a photo of paper. Can I still stamp it?</h3>
+                <p>Yes. JPG and PNG open in the same Stamp Maker. You will not get live text; you get the picture with a stamp on it. A fillable PDF with real fields is a different job: use Fill PDF Form.</p>
+                <h3>Is it safe to stamp a file that shows bank details?</h3>
+                <p>The file is processed in your browser and is not uploaded to us. You should still avoid covering the account number, and you should not email the invoice to support.</p>
+            </section>
+            <section class="guide-cta" aria-label="Open the stamp maker">
+                <h2>Stamp this invoice locally</h2>
+                <p>Open the Stamp Maker, use PAID or type DUE, and export. The invoice stays on your device.</p>
+                <div class="guide-cta-actions">
+                    <a href="/#tool" class="primary-btn">Open the Stamp Maker</a>
+                    <a href="approved-paid-stamp.html" class="secondary-btn">Status stamp guide</a>
+                </div>
+            </section>
+            <h2>Related guides</h2>
+            <div class="usecase-grid">
+                    <a class="usecase-card" href="company-stamp-maker.html"><h3>Company seal</h3><p>A circular or address stamp for the issuer, separate from PAID.</p></a>
+                    <a class="usecase-card" href="date-stamp.html"><h3>Date stamp</h3><p>A round RECEIVED or PAID seal saved as a PNG.</p></a>
+                    <a class="usecase-card" href="merge-pdf.html"><h3>Merge PDF</h3><p>Join a month of stamped invoices into one file.</p></a>
+                    <a class="usecase-card" href="compress-pdf.html"><h3>Compress PDF</h3><p>Shrink the download if an email limit complains.</p></a>
+            </div>
+        </article>
+    </main>
+    <footer class="app-footer">
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="/" class="logo">
+                        <i class="fa-solid fa-stamp"></i>
+                        <span>Online Stamp Doc</span>
+                    </a>
+                    <p>Stamp and edit PDFs in your browser. Private — files never leave your device.</p>
+                </div>
+                <nav class="footer-nav-col" aria-label="Popular tools">
+                    <h4>Popular tools</h4>
+                    <ul>
+                        <li><a href="tools.html">All Tools</a></li>
+                        <li><a href="/">Stamp Maker</a></li>
+                        <li><a href="compress-pdf.html">Compress PDF</a></li>
+                        <li><a href="merge-pdf.html">Merge PDF</a></li>
+                        <li><a href="pdf-to-jpg.html">PDF to JPG</a></li>
+                        <li><a href="sign-pdf.html">Sign PDF</a></li>
+                        <li><a href="add-text-pdf.html">Add Text to PDF</a></li>
+                        <li><a href="compress-image-kb.html">Compress to 20KB</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Company">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Guides">
+                    <h4>Guides</h4>
+                    <ul>
+                        <li><a href="guide-how-to-stamp-pdf.html">How to stamp a PDF</a></li>
+                        <li><a href="company-stamp-maker.html">Company stamp</a></li>
+                        <li><a href="approved-paid-stamp.html">Approved &amp; paid</a></li>
+                        <li><a href="invoice-stamp-maker.html">Invoice stamps</a></li>
+                        <li><a href="notary-official-seal-maker.html">Official seals</a></li>
+                        <li><a href="confidential-draft-stamp.html">Confidential &amp; draft</a></li>
+                        <li><a href="guide-business-stamps.html">Business stamps</a></li>
+                        <li><a href="guide-security.html">Security</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Legal">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><button type="button" class="cookie-settings-link" id="footer-cookie-settings">Cookie settings</button></li>
+                    </ul>
+                </nav>
+            </div>
+            <nav class="footer-all-tools" aria-label="All tools">
+                <h4>All tools</h4>
+                <ul>
+                    <li><a href="/">Stamp Maker</a></li><li><a href="watermark-pdf.html">Watermark</a></li><li><a href="sign-pdf.html">Sign PDF</a></li><li><a href="date-stamp.html">Date Stamp</a></li><li><a href="merge-pdf.html">Merge PDF</a></li><li><a href="split-pdf.html">Split PDF</a></li><li><a href="compress-pdf.html">Compress PDF</a></li><li><a href="delete-pdf-pages.html">Delete Pages</a></li><li><a href="organize-pdf.html">Organize PDF</a></li><li><a href="extract-pdf-text.html">Extract Text</a></li><li><a href="crop-pdf.html">Crop PDF</a></li><li><a href="header-footer-pdf.html">Header Footer</a></li><li><a href="pdf-to-jpg.html">PDF to JPG</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="jpg-to-pdf.html">JPG to PDF</a></li><li><a href="png-to-pdf.html">PNG to PDF</a></li><li><a href="passport-photo.html">Passport Photo</a></li><li><a href="rotate-pdf.html">Rotate PDF</a></li><li><a href="page-numbers-pdf.html">Page Numbers</a></li><li><a href="pdf-to-png.html">PDF to PNG</a></li><li><a href="grayscale-pdf.html">Grayscale PDF</a></li><li><a href="reverse-pdf.html">Reverse PDF</a></li><li><a href="text-to-pdf.html">Text to PDF</a></li><li><a href="add-blank-pages.html">Blank Pages</a></li><li><a href="resize-pdf.html">Resize PDF</a></li><li><a href="pdf-to-zip.html">PDF to ZIP</a></li><li><a href="remove-pdf-metadata.html">Remove Metadata</a></li><li><a href="nup-pdf.html">2-Up PDF</a></li><li><a href="flip-pdf.html">Flip PDF</a></li><li><a href="compress-image.html">Compress Image</a></li><li><a href="resize-image.html">Resize Image</a></li><li><a href="png-to-jpg.html">PNG to JPG</a></li><li><a href="jpg-to-png.html">JPG to PNG</a></li><li><a href="webp-to-pdf.html">WEBP to PDF</a></li><li><a href="heic-to-jpg.html">HEIC to JPG</a></li><li><a href="heic-to-pdf.html">HEIC to PDF</a></li><li><a href="extract-pdf-images.html">Extract Images</a></li><li><a href="webp-to-jpg.html">WEBP to JPG</a></li><li><a href="image-to-webp.html">Image to WEBP</a></li><li><a href="crop-image.html">Crop Image</a></li><li><a href="rotate-image.html">Rotate Image</a></li><li><a href="flip-image.html">Flip Image</a></li><li><a href="scan-to-pdf.html">Scan to PDF</a></li><li><a href="split-pdf-pages.html">PDF to Single Pages</a></li><li><a href="redact-pdf.html">Redact PDF</a></li><li><a href="add-text-pdf.html">Add Text to PDF</a></li><li><a href="fill-pdf.html">Fill PDF Form</a></li><li><a href="compress-image-kb.html">Compress to 20KB</a></li><li><a href="watermark-image.html">Watermark Image</a></li><li><a href="avif-to-jpg.html">AVIF to JPG</a></li>
+                </ul>
+            </nav>
+            <p class="footer-copy">&copy; 2026 Online Stamp Doc</p>
+        </div>
+    </footer>
+</body>
+</html>

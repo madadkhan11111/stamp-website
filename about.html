@@ -24,7 +24,33 @@
     </script>
     <meta name="google-adsense-account" content="ca-pub-2509436669190309">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Online Stamp Doc</title>
+    <title>About Online Stamp Doc — Private Browser PDF Tools</title>
+    <meta name="description" content="How Online Stamp Doc stamps PDFs in your browser with PDF.js and PDF-lib, how the tools are checked, and how to reach support@onlinestampdoc.com.">
+    <meta property="og:title" content="About Online Stamp Doc">
+    <meta property="og:description" content="Client-side PDF stamping with PDF.js and PDF-lib. Documents stay on your device. Support: support@onlinestampdoc.com.">
+    <meta property="og:url" content="https://onlinestampdoc.com/about.html">
+    <meta property="og:image" content="https://onlinestampdoc.com/og-stamp.png">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "url": "https://onlinestampdoc.com/about.html",
+        "name": "About Online Stamp Doc",
+        "description": "How Online Stamp Doc processes PDFs in the browser, how the tools are maintained, and how to contact support.",
+        "mainEntity": {
+            "@type": "Organization",
+            "name": "Online Stamp Doc",
+            "url": "https://onlinestampdoc.com/",
+            "email": "support@onlinestampdoc.com",
+            "logo": "https://onlinestampdoc.com/favicon.svg",
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "email": "support@onlinestampdoc.com",
+                "contactType": "customer support"
+            }
+        }
+    }
+    </script>
     <!-- Google Fonts for Multi-Language Support -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,33 +96,56 @@
     <main class="app-main" style="min-height: calc(100vh - 200px);">
         <div class="page-content">
             <h1>About Online Stamp Doc</h1>
-            
+            <p>Online Stamp Doc is a free set of browser tools for designing a stamp and for everyday PDF and image jobs such as merge, compress, and convert. The stamp and PDF tools run on your device. This page says who maintains them, what “on your device” means in practice, how a change gets checked, and how to reach a person. It does not invent a street address or a staff page of named experts. Support is by email.</p>
+
             <div class="about-section">
-                <h2>Our Vision</h2>
-                <p>At Online Stamp Doc, we believe that the digital transformation of businesses should be accessible, affordable, and secure. For decades, physical rubber stamps have been a staple of professional life—representing authority, organization, and validation. As the world moves toward paperless offices, we recognized the need for a digital equivalent that doesn't compromise on the "official" feel of traditional documents.</p>
-                <p>Our mission is to provide the world's most intuitive and powerful online stamp creation tool, empowering freelancers, small businesses, and large enterprises to maintain professional standards without the need for physical hardware or expensive software subscriptions.</p>
-            </div>
-            
-            <div class="about-section">
-                <h2>What Sets Us Apart?</h2>
-                <p>Unlike many other online document tools, Online Stamp Doc was built with a "Privacy-First" architecture. Most PDF tools require you to upload your sensitive documents to their servers for processing. This creates a significant security risk for confidential contracts, financial statements, and personal IDs.</p>
-                <p><strong>We do things differently.</strong> All the heavy lifting—rendering the stamps, modifying the PDF structures, and exporting the final files—happens entirely within your own web browser. Your files never touch our servers. This means you can use our tool even for your most sensitive documents with 100% confidence in your data privacy.</p>
+                <h2>What the site is for</h2>
+                <p>Rubber stamps still show up on invoices, letters, and internal copies because a single word — PAID, RECEIVED, DRAFT — is faster to see than a paragraph. The Stamp Maker draws that kind of mark, plus circular company seals, rectangular blocks, and address stamps, then places one design on a PDF, JPG, or PNG. Guides for those jobs are linked from the <a href="tools.html#stamp-guides">tools page</a> and from the footer. The step-by-step version is <a href="guide-how-to-stamp-pdf.html">how to stamp a PDF without uploading</a>.</p>
+                <p>The other tools (merge, split, compress, image conversion, and the rest) use the same rule: the file is read in the tab, and the download is produced in the tab. They are utilities, not a law firm, a notary, or a government portal. A seal drawn here is a picture. It does not register a company or notarize a page. That limit is written out on the <a href="notary-official-seal-maker.html">official seal template</a> page.</p>
             </div>
 
             <div class="about-section">
-                <h2>Our Technology Stack</h2>
-                <p>To achieve high-performance document processing in the browser, we utilize industry-leading open-source libraries:</p>
+                <h2>How a document stays on your device</h2>
+                <p>There is no upload form that posts your PDF to onlinestampdoc.com for stamping. When you choose a file, the browser reads the bytes into memory in that tab.</p>
                 <ul>
-                    <li><strong>PDF.js:</strong> Developed by Mozilla, this library allows us to render PDF documents with pixel-perfect accuracy directly onto an HTML5 canvas.</li>
-                    <li><strong>PDF-lib:</strong> This powerful engine allows us to modify existing PDF files, enabling us to "burn" your custom stamps into the document layer rather than just placing an image on top.</li>
-                    <li><strong>HTML5 Canvas:</strong> Our stamp designer uses the latest web canvas technologies to provide a real-time, high-resolution preview of your design, including complex effects like transparency and distress textures.</li>
+                    <li><strong>PDF.js</strong> (the PDF renderer maintained by Mozilla) draws each page onto a canvas so you can see where the stamp sits. That preview is local.</li>
+                    <li>The stamp itself is drawn on an <strong>HTML canvas</strong>: shape, the words you typed, ink color, optional logo, and the optional rough “ink” edge. The preview and the exported graphic are the same canvas image, so you are not approving one picture and downloading another design.</li>
+                    <li><strong>PDF-lib</strong> builds a new PDF in memory and embeds that stamp image into the pages you left switched on. Images are exported as a new image instead. The browser then saves the download to your computer.</li>
+                    <li>Closing the tab drops the working copy. We do not keep a queue of documents, and we cannot fetch a file you forgot to download. Presets you explicitly save stay in this browser’s local storage until you clear site data.</li>
+                </ul>
+                <p>The PDF tools show a 10MB cap because the work uses this device’s memory. Password-protected PDFs are not opened; the site has no unlock feature. A scanned page stays a picture — there is no cloud OCR step that would require sending the page away. The <a href="guide-security.html">security guide</a> covers the same model, including what it does not protect you from once you email the file to someone else.</p>
+            </div>
+
+            <div class="about-section">
+                <h2>Quality and accuracy</h2>
+                <p>Accuracy here means the exported file matches the preview: the words you typed, the color you picked, the page you toggled on, and the position you dragged. It does not mean a certified timestamp, a check against a company registry, or a guarantee that a bank will treat the mark as a signature.</p>
+                <ul>
+                    <li>Character limits are visible in the fields (for example 15 characters in a circular center word). If a name does not fit, the field stops you; the tool does not silently invent a shorter legal name.</li>
+                    <li>Multi-page PDFs use one stamp design. “Stamp this page” includes or skips each page. A second wording is a second export.</li>
+                    <li>Sample text, including a sample date on a new circular stamp, stays in the file if you do not replace it. The guides tell you to read that line before you export.</li>
+                    <li>Opacity, border thickness, and the ink texture are cosmetic. They do not prove wet ink.</li>
                 </ul>
             </div>
 
             <div class="about-section">
-                <h2>Commitment to Free Access</h2>
-                <p>We are committed to keeping the core features of Online Stamp Doc free for everyone. To support hosting and ongoing development, we display ads through Google AdSense. Advertisements never receive your documents — files stay in your browser. You can accept personalized ads or choose essential cookies only. See our <a href="privacy.html">Privacy Policy</a>.</p>
-                <p>By using Online Stamp Doc, you are joining a community of thousands of professionals who value efficiency, security, and professional presentation. We are constantly updating our tool with new stamp shapes, fonts, and features based on user feedback.</p>
+                <h2>How the tools are tested and maintained</h2>
+                <p>The public site is built from this project’s source. <code>build-site.js</code> copies every public page, writes <code>sitemap.xml</code>, injects the analytics tag, and stops if a page is missing its canonical URL, has invalid JSON-LD, has a broken internal link, or would load Google Analytics in a way that blocks the first paint. That check is mechanical. It does not judge whether a sentence is helpful.</p>
+                <p>When a tool changes, the page is opened and the action is run: drop a local PDF or image, confirm the preview, and download. We recheck a one-page PDF, a multi-page PDF with the stamp on only one page, and a JPG or PNG when the change touches stamping. The same flow is checked in a narrow viewport because most of the layout stacks on a phone. We do not publish a named QA department, and we do not claim a lab certification.</p>
+                <p>PDF.js and PDF-lib are shipped with the page as the libraries that render and rewrite PDFs. If a browser update breaks a flow, the fix is a change to this site, not a request that you upload the file so we can repair it by hand. Known gaps stay documented on the tool guides: no password removal, no OCR, and size limits.</p>
+            </div>
+
+            <div class="about-section">
+                <h2>Guides, ads, and measurement</h2>
+                <p>Guides on this site describe the tools as they work today. They are updated with the product. They are not bylined to fictional authors. If a guide and a button label disagree, the button is what the tool will do, and the guide should be corrected.</p>
+                <p>The tools stay free. Hosting is supported by Google AdSense if you choose Accept, and by the same choice we measure visits with Google Analytics 4. Consent Mode defaults to denied until you accept. Essential only keeps analytics storage denied. Ads and Analytics do not receive the document. Details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+            </div>
+
+            <div class="about-section">
+                <h2>Contact</h2>
+                <div class="about-note">
+                    <p>Email <a href="mailto:support@onlinestampdoc.com">support@onlinestampdoc.com</a>. That is the support address for broken tools, privacy questions, and corrections to a guide. You can also use the <a href="contact.html">contact page</a>.</p>
+                </div>
+                <p>Tell us the browser, the tool page, and what you saw. Say whether the file is under 10MB and whether it asks for a password. Do not attach passports, invoices, contracts, or other original documents. We cannot process them for you, and we do not want copies. We typically reply within 1–2 business days. There is no public office address because support is handled by email.</p>
             </div>
         </div>
     </main>
@@ -128,8 +177,19 @@
                     <ul>
                         <li><a href="about.html">About</a></li>
                         <li><a href="contact.html">Contact</a></li>
-                        <li><a href="guide-business-stamps.html">Stamp Guide</a></li>
-                        <li><a href="guide-security.html">Security Guide</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Guides">
+                    <h4>Guides</h4>
+                    <ul>
+                        <li><a href="guide-how-to-stamp-pdf.html">How to stamp a PDF</a></li>
+                        <li><a href="company-stamp-maker.html">Company stamp</a></li>
+                        <li><a href="approved-paid-stamp.html">Approved &amp; paid</a></li>
+                        <li><a href="invoice-stamp-maker.html">Invoice stamps</a></li>
+                        <li><a href="notary-official-seal-maker.html">Official seals</a></li>
+                        <li><a href="confidential-draft-stamp.html">Confidential &amp; draft</a></li>
+                        <li><a href="guide-business-stamps.html">Business stamps</a></li>
+                        <li><a href="guide-security.html">Security</a></li>
                     </ul>
                 </nav>
                 <nav class="footer-nav-col" aria-label="Legal">

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script>
+        /* Canonical URL guard: keep Google on one indexable URL per page */
+        (function () {
+            var host = location.hostname;
+            var path = location.pathname;
+            if (host === 'www.onlinestampdoc.com') {
+                location.replace('https://onlinestampdoc.com' + path + location.search + location.hash);
+                return;
+            }
+            if (host !== 'onlinestampdoc.com') return;
+            if (path === '/index.html' || path === '/index') {
+                location.replace('/' + location.search + location.hash);
+                return;
+            }
+            // GitHub Pages serves /page and /page.html as duplicates — force .html canonical
+            if (path.length > 1 && !path.endsWith('/') && path.indexOf('.') === -1) {
+                location.replace(path + '.html' + location.search + location.hash);
+            }
+        })();
+    </script>
+    <meta name="google-adsense-account" content="ca-pub-2509436669190309">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official &amp; Notary-Style Seal Templates for PDF | Online Stamp Doc</title>
+    <meta name="description" content="Design a custom circular seal template and place it on a PDF in your browser. A visual layout only — not a commissioned notary stamp.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://onlinestampdoc.com/notary-official-seal-maker.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Online Stamp Doc">
+    <meta property="og:title" content="Official &amp; Notary-Style Seal Templates for PDF | Online Stamp Doc">
+    <meta property="og:description" content="Design a custom circular seal template and place it on a PDF in your browser. A visual layout only — not a commissioned notary stamp.">
+    <meta property="og:url" content="https://onlinestampdoc.com/notary-official-seal-maker.html">
+    <meta property="og:image" content="https://onlinestampdoc.com/og-stamp.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Online Stamp Doc — stamp PDFs privately in your browser">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Official &amp; Notary-Style Seal Templates for PDF | Online Stamp Doc">
+    <meta name="twitter:description" content="Design a custom circular seal template and place it on a PDF in your browser. A visual layout only — not a commissioned notary stamp.">
+    <meta name="twitter:image" content="https://onlinestampdoc.com/og-stamp.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://onlinestampdoc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://onlinestampdoc.com/tools.html#stamp-guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Official seals",
+          "item": "https://onlinestampdoc.com/notary-official-seal-maker.html"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does this make me a notary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A notary public is appointed by a government. This site does not appoint anyone, does not check a commission, and does not produce a legally commissioned notary seal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I put “Notary Public” on the ring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if you are actually a notary and your local rules allow that wording on a stamp you create. Many places specify the exact seal, the vendor, or an embosser. If you are not a notary, do not use that title. Impersonating one can be a crime."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a seal template the same as notarizing a PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Notarizing is a formal act with identity checks and a journal in many jurisdictions. Placing a circle on a PDF does none of that. The file also does not receive a cryptographic notary certificate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a legitimate use of this page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drafting how a club, school, charity, or company seal should look; marking an internal “office copy”; or preparing artwork before you order a physical stamp from a vendor your rules allow."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are documents uploaded to design the seal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The preview is an HTML canvas. If you apply the seal to a PDF, PDF.js and PDF-lib do that work in the tab. We do not receive the document."
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Official Seal Template Maker",
+      "url": "https://onlinestampdoc.com/notary-official-seal-maker.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "browserRequirements": "Requires a modern browser with JavaScript. Files are processed on the device.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Design a custom circular seal template and place it on a PDF in your browser. A visual layout only — not a commissioned notary stamp.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Online Stamp Doc",
+        "url": "https://onlinestampdoc.com/"
+      }
+    }
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="styles.css?v=20261217a">
+    <script src="ads-consent.js?v=20261217a" defer></script>
+</head>
+<body class="guide-page">
+    <header class="app-header">
+        <a href="/" class="logo" style="text-decoration: none;">
+            <i class="fa-solid fa-stamp"></i>
+            <span>Online Stamp Doc</span>
+        </a>
+    </header>
+    <main class="app-main">
+        <article class="page-content">
+            <nav class="guide-crumbs" aria-label="Breadcrumb">
+                <a href="/">Home</a> / <a href="tools.html#stamp-guides">Guides</a> / <span>Official seals</span>
+            </nav>
+            <h1>Create a circular official or notary-style seal template</h1>
+            <p class="guide-meta"><span>Updated December 2026</span><span>Online Stamp Doc</span></p>
+
+            <p>People search for a notary seal maker when they want a double-ring circle: a name around the edge, a title in the middle, a jurisdiction or a year underneath. Online Stamp Doc can draw that layout and place it on a PDF or image. It cannot make the result a notary stamp. This page is deliberately blunt about that, because a convincing circle is easy to misuse and the tool will not ask for a commission number before it draws one.</p>
+            <p>If you need a normal business mark — company name, city, address — use the <a href="company-stamp-maker.html">company stamp maker</a>. The steps for dragging the finished graphic onto a file are in <a href="guide-how-to-stamp-pdf.html">how to stamp a PDF without uploading</a>. Nothing on this page uploads your document.</p>
+
+            <h2>What you can honestly make</h2>
+            <p>A circular template is a picture. Fair uses include a club or school seal you are allowed to design, a charity’s “office copy” mark, a company chop for internal papers, or a mockup you will send to a stamp shop that is permitted to manufacture the real device. The ring text, the center word, and the bottom line are whatever you type. The center word allows 15 characters. The bottom line allows 20. A long official name will not fit in the center; put the long line on the ring and keep the center to a short title such as “SEAL” or “OFFICE COPY”.</p>
+            <p>Under More options you can switch to oval or add a star shape, change the border, turn on a light ink texture, or place a simple logo from a transparent PNG. Those are design choices. They do not add legal effect. A signature, if you need one beside the seal, is a separate action in <a href="sign-pdf.html">Sign PDF</a> or the signature pad on the Stamp Maker. One export still carries one design, so the seal and the signature are two passes.</p>
+
+            <h2>What you must not pretend</h2>
+            <ul>
+                <li>Do not label a seal “Notary Public”, “Commissioner for Oaths”, or a court title unless you hold that office and the rules where you live allow you to create the artwork yourself. In a lot of places they do not. The required seal is issued, embossed, or sold through a controlled vendor.</li>
+                <li>Do not describe the downloaded PDF as notarized. Nobody checked an identity document. There is no notarial journal entry. There is no digital certificate from a notary. There is a circle of text.</li>
+                <li>Do not copy a government emblem, a court crest, or another person’s commission wording. A look-alike can be impersonation even if you add “template” in a filename nobody else sees.</li>
+                <li>Do not use the seal to push a lender, a buyer, or an agency into treating a draft as an official act. If they asked for a specific notarization product, this is not that product.</li>
+            </ul>
+            <p>Online Stamp Doc is not a law firm and not a notary service. We will not tell you that your jurisdiction allows a homemade seal. If you are unsure, stop and read the rule that applies to you, or ask the commissioning authority. Support can explain how the tool draws a circle. Support cannot clear a seal for filing. The address is <a href="mailto:support@onlinestampdoc.com">support@onlinestampdoc.com</a>.</p>
+
+            <h2>Build a circular template you are allowed to use</h2>
+            <ol>
+                <li>Open the <a href="/#tool">Stamp Maker</a>. Leave the type on Circular seal. Ignore the PAID and APPROVED templates unless you are making a status stamp, which is a different job.</li>
+                <li>Center word: a short label you are entitled to use, such as the club’s initials or “SEAL”. Ring text: the organization’s real name, not a public office you do not hold. Date / bottom: a city, a founding year, or a document date. Delete the sample date if it is wrong.</li>
+                <li>Choose blue or black. Red reads as a warning or a payment stamp and fights the “official but calm” look. Royal blue is one of the presets.</li>
+                <li>Open More options if the ring feels thin. Border thickness runs from a hairline to a heavy ring. Realistic ink effect softens a sterile vector. Skip the logo if the center word needs the space.</li>
+                <li>Read the preview out loud. If any word implies an office you do not hold, change it before the file exists. Then Save PNG for artwork, or Next: Stamp Document to place the circle on a PDF you are allowed to mark.</li>
+                <li>On the document, keep the seal off of other people’s signatures and off of any notarial certificate wording that is already on the page. Export, and keep an unmarked original if the seal was only a draft layout.</li>
+            </ol>
+
+            <h2>How the file is handled</h2>
+            <p>The live preview is an HTML canvas. When you stamp a PDF, PDF.js paints the page so you can see the circle, and PDF-lib writes the image into a new PDF in memory. The download is a normal save from the browser. There is no upload endpoint for the document. That privacy story is the same one in the <a href="guide-security.html">security guide</a>, and it does not upgrade a picture into a notarization. A private fake seal is still a fake seal.</p>
+            <p>Presets you save under More options stay in this browser’s local storage so you can reopen a club seal later. They are not verified identities. Clearing cookies or site data removes them. The 10MB limit on the document step still applies, and password-protected PDFs still will not open.</p>
+            <p>If you only needed a company address on letterhead, you are on the wrong layout. Switch to the address stamp type described in the company guide: five lines, no ring, no implication of a public office. If you needed APPROVED on a form, use the status templates instead of inventing an official-looking ring around that word.</p>
+
+            <section class="guide-faq" id="faq" aria-labelledby="faq-heading">
+                <h2 id="faq-heading">Questions people ask</h2>
+                <h3>Does this make me a notary?</h3>
+                <p>No. A notary public is appointed by a government. This site does not appoint anyone, does not check a commission, and does not produce a legally commissioned notary seal.</p>
+                <h3>Can I put “Notary Public” on the ring?</h3>
+                <p>Only if you are actually a notary and your local rules allow that wording on a stamp you create. Many places specify the exact seal, the vendor, or an embosser. If you are not a notary, do not use that title. Impersonating one can be a crime.</p>
+                <h3>Is a seal template the same as notarizing a PDF?</h3>
+                <p>No. Notarizing is a formal act with identity checks and a journal in many jurisdictions. Placing a circle on a PDF does none of that. The file also does not receive a cryptographic notary certificate.</p>
+                <h3>What is a legitimate use of this page?</h3>
+                <p>Drafting how a club, school, charity, or company seal should look; marking an internal “office copy”; or preparing artwork before you order a physical stamp from a vendor your rules allow.</p>
+                <h3>Are documents uploaded to design the seal?</h3>
+                <p>No. The preview is an HTML canvas. If you apply the seal to a PDF, PDF.js and PDF-lib do that work in the tab. We do not receive the document.</p>
+            </section>
+            <section class="guide-cta" aria-label="Open the stamp maker">
+                <h2>Design the circular template</h2>
+                <p>Open the Stamp Maker on the circular seal. Use your own organization’s wording.</p>
+                <div class="guide-cta-actions">
+                    <a href="/#tool" class="primary-btn">Open the circular seal tool</a>
+                    <a href="company-stamp-maker.html" class="secondary-btn">Company stamp guide</a>
+                </div>
+            </section>
+            <h2>Related guides</h2>
+            <div class="usecase-grid">
+                    <a class="usecase-card" href="company-stamp-maker.html"><h3>Company stamps</h3><p>Trading names and address blocks, without official-seal wording.</p></a>
+                    <a class="usecase-card" href="guide-how-to-stamp-pdf.html"><h3>How to stamp a PDF</h3><p>Place, resize, and export without uploading.</p></a>
+                    <a class="usecase-card" href="sign-pdf.html"><h3>Sign PDF</h3><p>A drawn signature is a separate step from a seal graphic.</p></a>
+                    <a class="usecase-card" href="guide-security.html"><h3>Security guide</h3><p>The PDF stays in the browser either way.</p></a>
+            </div>
+        </article>
+    </main>
+    <footer class="app-footer">
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="/" class="logo">
+                        <i class="fa-solid fa-stamp"></i>
+                        <span>Online Stamp Doc</span>
+                    </a>
+                    <p>Stamp and edit PDFs in your browser. Private — files never leave your device.</p>
+                </div>
+                <nav class="footer-nav-col" aria-label="Popular tools">
+                    <h4>Popular tools</h4>
+                    <ul>
+                        <li><a href="tools.html">All Tools</a></li>
+                        <li><a href="/">Stamp Maker</a></li>
+                        <li><a href="compress-pdf.html">Compress PDF</a></li>
+                        <li><a href="merge-pdf.html">Merge PDF</a></li>
+                        <li><a href="pdf-to-jpg.html">PDF to JPG</a></li>
+                        <li><a href="sign-pdf.html">Sign PDF</a></li>
+                        <li><a href="add-text-pdf.html">Add Text to PDF</a></li>
+                        <li><a href="compress-image-kb.html">Compress to 20KB</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Company">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Guides">
+                    <h4>Guides</h4>
+                    <ul>
+                        <li><a href="guide-how-to-stamp-pdf.html">How to stamp a PDF</a></li>
+                        <li><a href="company-stamp-maker.html">Company stamp</a></li>
+                        <li><a href="approved-paid-stamp.html">Approved &amp; paid</a></li>
+                        <li><a href="invoice-stamp-maker.html">Invoice stamps</a></li>
+                        <li><a href="notary-official-seal-maker.html">Official seals</a></li>
+                        <li><a href="confidential-draft-stamp.html">Confidential &amp; draft</a></li>
+                        <li><a href="guide-business-stamps.html">Business stamps</a></li>
+                        <li><a href="guide-security.html">Security</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Legal">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><button type="button" class="cookie-settings-link" id="footer-cookie-settings">Cookie settings</button></li>
+                    </ul>
+                </nav>
+            </div>
+            <nav class="footer-all-tools" aria-label="All tools">
+                <h4>All tools</h4>
+                <ul>
+                    <li><a href="/">Stamp Maker</a></li><li><a href="watermark-pdf.html">Watermark</a></li><li><a href="sign-pdf.html">Sign PDF</a></li><li><a href="date-stamp.html">Date Stamp</a></li><li><a href="merge-pdf.html">Merge PDF</a></li><li><a href="split-pdf.html">Split PDF</a></li><li><a href="compress-pdf.html">Compress PDF</a></li><li><a href="delete-pdf-pages.html">Delete Pages</a></li><li><a href="organize-pdf.html">Organize PDF</a></li><li><a href="extract-pdf-text.html">Extract Text</a></li><li><a href="crop-pdf.html">Crop PDF</a></li><li><a href="header-footer-pdf.html">Header Footer</a></li><li><a href="pdf-to-jpg.html">PDF to JPG</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="jpg-to-pdf.html">JPG to PDF</a></li><li><a href="png-to-pdf.html">PNG to PDF</a></li><li><a href="passport-photo.html">Passport Photo</a></li><li><a href="rotate-pdf.html">Rotate PDF</a></li><li><a href="page-numbers-pdf.html">Page Numbers</a></li><li><a href="pdf-to-png.html">PDF to PNG</a></li><li><a href="grayscale-pdf.html">Grayscale PDF</a></li><li><a href="reverse-pdf.html">Reverse PDF</a></li><li><a href="text-to-pdf.html">Text to PDF</a></li><li><a href="add-blank-pages.html">Blank Pages</a></li><li><a href="resize-pdf.html">Resize PDF</a></li><li><a href="pdf-to-zip.html">PDF to ZIP</a></li><li><a href="remove-pdf-metadata.html">Remove Metadata</a></li><li><a href="nup-pdf.html">2-Up PDF</a></li><li><a href="flip-pdf.html">Flip PDF</a></li><li><a href="compress-image.html">Compress Image</a></li><li><a href="resize-image.html">Resize Image</a></li><li><a href="png-to-jpg.html">PNG to JPG</a></li><li><a href="jpg-to-png.html">JPG to PNG</a></li><li><a href="webp-to-pdf.html">WEBP to PDF</a></li><li><a href="heic-to-jpg.html">HEIC to JPG</a></li><li><a href="heic-to-pdf.html">HEIC to PDF</a></li><li><a href="extract-pdf-images.html">Extract Images</a></li><li><a href="webp-to-jpg.html">WEBP to JPG</a></li><li><a href="image-to-webp.html">Image to WEBP</a></li><li><a href="crop-image.html">Crop Image</a></li><li><a href="rotate-image.html">Rotate Image</a></li><li><a href="flip-image.html">Flip Image</a></li><li><a href="scan-to-pdf.html">Scan to PDF</a></li><li><a href="split-pdf-pages.html">PDF to Single Pages</a></li><li><a href="redact-pdf.html">Redact PDF</a></li><li><a href="add-text-pdf.html">Add Text to PDF</a></li><li><a href="fill-pdf.html">Fill PDF Form</a></li><li><a href="compress-image-kb.html">Compress to 20KB</a></li><li><a href="watermark-image.html">Watermark Image</a></li><li><a href="avif-to-jpg.html">AVIF to JPG</a></li>
+                </ul>
+            </nav>
+            <p class="footer-copy">&copy; 2026 Online Stamp Doc</p>
+        </div>
+    </footer>
+</body>
+</html>
