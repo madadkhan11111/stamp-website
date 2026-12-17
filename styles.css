@@ -72,12 +72,25 @@
     box-sizing: border-box;
 }
 
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    overflow-x: clip;
+    touch-action: pan-y;
+}
+
 body {
     font-family: var(--font-sans);
     background-color: var(--bg-primary);
     color: var(--text-primary);
     min-height: 100vh;
+    width: 100%;
+    max-width: 100%;
     overflow-x: hidden;
+    overflow-x: clip;
+    touch-action: pan-y;
+    overscroll-behavior-x: none;
     position: relative;
     transition: background-color var(--transition-normal), color var(--transition-normal);
 }
@@ -3189,8 +3202,10 @@ html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
     overflow-x: hidden;
+    overflow-x: clip;
     max-width: 100%;
-    touch-action: manipulation;
+    width: 100%;
+    touch-action: pan-y;
 }
 
 /* Prefer larger tap targets on coarse pointers */

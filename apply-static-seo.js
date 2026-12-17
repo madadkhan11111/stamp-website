@@ -12,8 +12,8 @@ const vm = require('vm');
 const COPY = require('./tool-page-copy.js');
 const SITE = 'https://onlinestampdoc.com';
 const OG_IMAGE = SITE + '/og-image.png';
-const CSS_VERSION = '20261218c';
-const ASSET_VERSION = '20261218c';
+const CSS_VERSION = '20261218d';
+const ASSET_VERSION = '20261218d';
 
 const LINKS = [
     { href: '/', label: 'Stamp Maker' },
@@ -630,10 +630,22 @@ function applyFile(file, guides) {
     const full = path.join(__dirname, file);
     let html = fs.readFileSync(full, 'utf8');
     const canonical = attr(html, /<link rel="canonical" href="([^"]+)"/);
+    if (!html.includes("e.touches.length > 1")) {
+        html = html.replace(
+            '(function () {\n',
+            '(function () {\n' +
+            '            document.addEventListener(\'touchmove\', function (e) {\n' +
+            '                if (e.touches && e.touches.length > 1) e.preventDefault();\n' +
+            '            }, { passive: false });\n' +
+            '            [\'gesturestart\', \'gesturechange\', \'gestureend\'].forEach(function (name) {\n' +
+            '                document.addEventListener(name, function (e) { e.preventDefault(); }, { passive: false });\n' +
+            '            });\n'
+        );
+    }
     html = bumpAssetVersions(html);
     html = html.replace(
         /<meta name="viewport" content="[^"]*">/,
-        '<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, viewport-fit=cover">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">'
     );
     html = ensureMetaDescription(html, file);
     html = nonBlockingFonts(html);
