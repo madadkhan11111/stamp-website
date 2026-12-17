@@ -256,7 +256,7 @@
             '<button type="submit"><i class="fa-solid fa-magnifying-glass"></i><span>Search</span></button>' +
             '<div class="tool-search-results" hidden></div>';
         const actions = header.querySelector('.header-actions');
-        if (actions) actions.insertBefore(form, actions.firstChild);
+        if (actions) header.insertBefore(form, actions);
         else header.appendChild(form);
         bindForm(form, { compact: true });
     }

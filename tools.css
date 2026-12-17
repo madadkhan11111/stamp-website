@@ -540,3 +540,57 @@
         padding: 0.4rem 0.7rem;
     }
 }
+
+@media (max-width: 720px) {
+    .tool-hero {
+        padding: 0.85rem 0.9rem 0.15rem;
+    }
+
+    .tool-hero h1 {
+        font-size: clamp(1.45rem, 6.2vw, 1.8rem);
+        margin-bottom: 0.35rem;
+    }
+
+    .tool-hero p {
+        font-size: 0.95rem;
+        margin-bottom: 0.45rem;
+    }
+
+    .tool-badge {
+        margin-bottom: 0.5rem;
+    }
+
+    .tool-layout {
+        padding: 0.45rem 0.75rem 1.25rem;
+        gap: 0.7rem;
+    }
+
+    .tool-panel .glass-input,
+    .tool-layout input[type="text"],
+    .tool-layout input[type="number"],
+    .tool-layout input[type="search"],
+    .tool-layout select,
+    .tool-layout textarea {
+        font-size: 16px;
+        min-height: 46px;
+    }
+
+    .tool-actions .primary-btn,
+    .tool-actions .secondary-btn,
+    .tool-actions a.secondary-btn {
+        min-height: 48px;
+        width: 100%;
+    }
+
+    .tool-preview-wrap {
+        min-height: 180px;
+    }
+
+    .related-tools-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .related-tools-row a {
+        min-height: 84px;
+    }
+}

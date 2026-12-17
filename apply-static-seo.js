@@ -12,8 +12,8 @@ const vm = require('vm');
 const COPY = require('./tool-page-copy.js');
 const SITE = 'https://onlinestampdoc.com';
 const OG_IMAGE = SITE + '/og-image.png';
-const CSS_VERSION = '20261217a';
-const ASSET_VERSION = '20261217a';
+const CSS_VERSION = '20261218a';
+const ASSET_VERSION = '20261218a';
 
 const LINKS = [
     { href: '/', label: 'Stamp Maker' },
@@ -510,15 +510,17 @@ function bumpAssetVersions(html) {
     return html
         .replace(/styles\.css\?v=[^"]+/g, `styles.css?v=${CSS_VERSION}`)
         .replace(/tools\.css\?v=[^"]+/g, `tools.css?v=${CSS_VERSION}`)
-        .replace(/ads-consent\.js\?v=[^"]+/g, `ads-consent.js?v=${ASSET_VERSION}`);
+        .replace(/ads-consent\.js\?v=[^"]+/g, `ads-consent.js?v=${ASSET_VERSION}`)
+        .replace(/tools-search\.js\?v=[^"]+/g, `tools-search.js?v=${ASSET_VERSION}`)
+        .replace(/tools-common\.js\?v=[^"]+/g, `tools-common.js?v=${ASSET_VERSION}`);
 }
 
 const CRITICAL_CSS = `<style id="critical-css">
 body{margin:0;background:#f5f7fb;color:#1f2937;font-family:Outfit,system-ui,-apple-system,"Segoe UI",sans-serif}
 .app-header{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.75rem 1rem;background:#fff;border-bottom:1px solid #e6eaf0}
 .logo{display:flex;align-items:center;gap:.5rem;color:#e5322d;font-weight:700;text-decoration:none;font-size:1.15rem}
-.hero-section.hero-compact{padding:1.15rem 1rem .4rem;text-align:center}
-.hero-title{font-size:clamp(2rem,7.2vw,2.5rem);line-height:1.15;font-weight:800;letter-spacing:-.03em;margin:0 0 .5rem;color:#1f2937}
+.hero-section.hero-compact{padding:.65rem .9rem .1rem;text-align:center}
+.hero-title{font-size:clamp(1.7rem,6.6vw,2.05rem);line-height:1.15;font-weight:800;letter-spacing:-.03em;margin:0 0 .35rem;color:#1f2937}
 .hero-gradient{color:#e5322d}
 .hero-subtitle{font-size:1.02rem;line-height:1.5;color:#4b5563;margin:0 auto .75rem;max-width:40rem}
 .cookie-banner{position:fixed;left:0;right:0;bottom:0;transform:translateY(110%);visibility:hidden;pointer-events:none}
