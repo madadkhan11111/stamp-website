@@ -12,8 +12,8 @@ const vm = require('vm');
 const COPY = require('./tool-page-copy.js');
 const SITE = 'https://onlinestampdoc.com';
 const OG_IMAGE = SITE + '/og-image.png';
-const CSS_VERSION = '20261218b';
-const ASSET_VERSION = '20261218b';
+const CSS_VERSION = '20261218c';
+const ASSET_VERSION = '20261218c';
 
 const LINKS = [
     { href: '/', label: 'Stamp Maker' },

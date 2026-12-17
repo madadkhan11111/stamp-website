@@ -3609,47 +3609,50 @@ body {
    One clear header, a short hero, and a cookie bar
    that does not cover the tool.
    ========================================= */
-@media (max-width: 720px) {
+@media (max-width: 980px) {
     .app-header {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) auto;
-        align-items: center;
-        gap: 0.4rem 0.45rem;
-        padding: 0.5rem 0.7rem 0.55rem;
-        padding-top: calc(0.5rem + env(safe-area-inset-top, 0px));
-    }
-
-    .app-header .logo {
-        grid-column: 1;
-        grid-row: 1;
-        max-width: 100%;
-        min-width: 0;
-        font-size: 1.02rem;
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        gap: 0.4rem 0.35rem !important;
+        padding: 0.45rem 0.7rem 0.55rem !important;
+        padding-top: calc(0.45rem + env(safe-area-inset-top, 0px)) !important;
+        overflow: visible;
     }
 
     .app-header .header-actions {
-        grid-column: 2;
-        grid-row: 1;
-        margin-left: 0;
-        gap: 0.15rem;
+        display: contents;
     }
 
+    .app-header .logo {
+        order: 1;
+        flex: 1 1 auto;
+        min-width: 0;
+        max-width: calc(100% - 8.75rem);
+        font-size: 1.02rem;
+    }
+
+    .app-header .header-link,
+    .app-header .theme-toggle {
+        order: 2;
+        flex: 0 0 auto;
+    }
+
+    .app-header .tool-search,
     .app-header .tool-search-header,
     .app-header:has(.step-nav) .tool-search-header {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        width: 100%;
-        max-width: none;
-        min-width: 0;
-        margin: 0;
-        flex: none;
-        order: unset;
+        order: 3 !important;
+        flex: 1 1 100% !important;
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        margin: 0.1rem 0 0 !important;
     }
 
-    .app-header .tool-search-header input[type="search"] {
-        font-size: 16px;
+    .app-header .tool-search-header input[type="search"],
+    .app-header .tool-search input[type="search"] {
+        font-size: 16px !important;
         min-height: 44px;
-        padding: 0.55rem 0.8rem;
     }
 
     .app-header .tool-search-header button {
@@ -3659,16 +3662,25 @@ body {
 
     .app-header .step-nav,
     .app-header .tool-page-nav {
-        grid-column: 1 / -1;
-        grid-row: 3;
-        width: 100%;
-        order: unset;
+        order: 4 !important;
+        flex: 1 1 100% !important;
+        width: 100% !important;
+        max-width: 100% !important;
         margin: 0;
     }
 
-    .header-link span {
-        display: none;
+    .header-link span,
+    .header-link-tools span {
+        display: none !important;
     }
+
+    .app-main,
+    .tool-layout {
+        padding-bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px));
+    }
+}
+
+@media (max-width: 720px) {
 
     .hero-section.hero-compact {
         padding: 0.55rem 0.9rem 0.1rem;
@@ -3686,7 +3698,7 @@ body {
     }
 
     .app-main {
-        padding: 0.55rem 0.7rem 1rem;
+        padding: 0.55rem 0.7rem calc(5.25rem + env(safe-area-inset-bottom, 0px));
     }
 
     #step-1.step-section.active .preview-panel,
