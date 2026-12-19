@@ -5,6 +5,12 @@
     <script>
         /* Canonical URL guard: keep Google on one indexable URL per page */
         (function () {
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) e.preventDefault();
+            }, { passive: false });
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (name) {
+                document.addEventListener(name, function (e) { e.preventDefault(); }, { passive: false });
+            });
             var host = location.hostname;
             var path = location.pathname;
             if (host === 'www.onlinestampdoc.com') {
@@ -22,7 +28,7 @@
             }
         })();
     </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
     <meta name="google-adsense-account" content="ca-pub-2509436669190309">
     <title>Free Online Stamp Maker – Stamp PDF &amp; Images | OnlineStampDoc.com</title>
     <meta name="description" content="Need to stamp a document online? Design your custom stamp in seconds and apply it to any PDF or image — free, instant, and completely private. No file uploads ever.">
@@ -117,10 +123,10 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
-    <link rel="preload" href="styles.css?v=20261217a" as="style">
-    <link rel="stylesheet" href="styles.css?v=20261217a" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="styles.css?v=20261217a"></noscript>
-    <script src="ads-consent.js?v=20261217a" defer></script>
+    <link rel="preload" href="styles.css?v=20261218d" as="style">
+    <link rel="stylesheet" href="styles.css?v=20261218d" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="styles.css?v=20261218d"></noscript>
+    <script src="ads-consent.js?v=20261218d" defer></script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2509436669190309"
      crossorigin="anonymous"></script>
     <!-- seo-jsonld -->
@@ -885,8 +891,8 @@ body{margin:0;background:#f5f7fb;color:#1f2937;font-family:Outfit,system-ui,-app
             </div>
         </div>
     </div>
-    <script src="tools-common.js?v=20261217a" defer></script>
-    <script src="tools-search.js?v=20261217a" defer></script>
-    <script src="script.js?v=20260925h" defer></script>
+    <script src="tools-common.js?v=20261218d" defer></script>
+    <script src="tools-search.js?v=20261218d" defer></script>
+    <script src="script.js?v=20261218b" defer></script>
 </body>
 </html>

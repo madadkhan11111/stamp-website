@@ -5,6 +5,12 @@
     <script>
         /* Canonical URL guard: keep Google on one indexable URL per page */
         (function () {
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) e.preventDefault();
+            }, { passive: false });
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (name) {
+                document.addEventListener(name, function (e) { e.preventDefault(); }, { passive: false });
+            });
             var host = location.hostname;
             var path = location.pathname;
             if (host === 'www.onlinestampdoc.com') {
@@ -23,7 +29,7 @@
         })();
     </script>
     <meta name="google-adsense-account" content="ca-pub-2509436669190309">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
     <title>Add APPROVED, PAID, RECEIVED &amp; CONFIDENTIAL Stamps | Online Stamp Doc</title>
     <meta name="description" content="Place APPROVED, PAID, RECEIVED, CONFIDENTIAL, DRAFT, or VOID on a PDF or image in your browser. Free, private, and no file upload.">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -146,8 +152,8 @@
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap"></noscript>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
-    <link rel="stylesheet" href="styles.css?v=20261217a">
-    <script src="ads-consent.js?v=20261217a" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261218d">
+    <script src="ads-consent.js?v=20261218d" defer></script>
 </head>
 <body class="guide-page">
     <header class="app-header">

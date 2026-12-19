@@ -165,7 +165,7 @@
             existing.setAttribute('aria-label', 'Cookie consent');
             existing.innerHTML =
                 '<div class="cookie-content">' +
-                '<p>We use essential cookies to remember this choice. If you accept, we also measure visits with Google Analytics and show Google AdSense ads. Documents you stamp stay in your browser. Read our <a href="privacy.html" data-google-vignette="false">Privacy Policy</a>.</p>' +
+                '<p>Essential cookies remember this choice. Accept also allows Google Analytics and ads. Files stay in this browser. <a href="privacy.html" data-google-vignette="false">Privacy Policy</a>.</p>' +
                 '<div class="cookie-actions">' +
                 '<button type="button" class="secondary-btn" id="reject-cookies">Essential only</button>' +
                 '<button type="button" class="primary-btn" id="accept-cookies">Accept</button>' +
