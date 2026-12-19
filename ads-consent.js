@@ -32,6 +32,8 @@
         analytics_storage: 'denied',
         wait_for_update: 500
     });
+    window.gtag('set', 'ads_data_redaction', true);
+    window.__osdConsentDefault = true;
 
     if (!document.querySelector('meta[name="google-adsense-account"]')) {
         var meta = document.createElement('meta');
@@ -124,11 +126,18 @@
             window.gtag('consent', 'update', {
                 ad_storage: 'granted',
                 ad_user_data: 'granted',
-                ad_personalization: 'granted'
+                ad_personalization: 'granted',
+                analytics_storage: 'granted'
             });
             pendingNonPersonalized = false;
             tryLoadPending();
         } else if (choice === 'essential') {
+            window.gtag('consent', 'update', {
+                ad_storage: 'denied',
+                ad_user_data: 'denied',
+                ad_personalization: 'denied',
+                analytics_storage: 'denied'
+            });
             pendingNonPersonalized = true;
             tryLoadPending();
         }
@@ -156,10 +165,10 @@
             existing.setAttribute('aria-label', 'Cookie consent');
             existing.innerHTML =
                 '<div class="cookie-content">' +
-                '<p>Cookies run essential features and, if you allow, ads. Your files stay in this browser. <a href="privacy.html" data-google-vignette="false">Privacy Policy</a>.</p>' +
+                '<p>Essential cookies remember this choice. Accept also allows Google Analytics and ads. Files stay in this browser. <a href="privacy.html" data-google-vignette="false">Privacy Policy</a>.</p>' +
                 '<div class="cookie-actions">' +
                 '<button type="button" class="secondary-btn" id="reject-cookies">Essential only</button>' +
-                '<button type="button" class="primary-btn" id="accept-cookies">Accept ads</button>' +
+                '<button type="button" class="primary-btn" id="accept-cookies">Accept</button>' +
                 '</div></div>';
             document.body.appendChild(existing);
         }

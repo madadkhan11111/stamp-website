@@ -1,6 +1,12 @@
 (function () {
     const TOOL_SEARCH_ALIASES = {
         '/': 'stamp maker seal address company rubber ink',
+        'company-stamp-maker.html': 'company stamp maker circular rectangular business seal address',
+        'approved-paid-stamp.html': 'approved paid received confidential urgent stamp pdf',
+        'invoice-stamp-maker.html': 'invoice stamp paid due partial company seal bill',
+        'notary-official-seal-maker.html': 'notary official seal circular template stamp',
+        'confidential-draft-stamp.html': 'confidential draft copy void sample stamp watermark',
+        'guide-how-to-stamp-pdf.html': 'how to stamp a pdf online free without uploading guide',
         'watermark-pdf.html': 'watermark confidential draft stamp text overlay',
         'sign-pdf.html': 'sign signature draw autograph',
         'date-stamp.html': 'date received paid stamp seal',

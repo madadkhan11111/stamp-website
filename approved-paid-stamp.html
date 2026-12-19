@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script>
+        /* Canonical URL guard: keep Google on one indexable URL per page */
+        (function () {
+            document.addEventListener('touchmove', function (e) {
+                if (e.touches && e.touches.length > 1) e.preventDefault();
+            }, { passive: false });
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (name) {
+                document.addEventListener(name, function (e) { e.preventDefault(); }, { passive: false });
+            });
+            var host = location.hostname;
+            var path = location.pathname;
+            if (host === 'www.onlinestampdoc.com') {
+                location.replace('https://onlinestampdoc.com' + path + location.search + location.hash);
+                return;
+            }
+            if (host !== 'onlinestampdoc.com') return;
+            if (path === '/index.html' || path === '/index') {
+                location.replace('/' + location.search + location.hash);
+                return;
+            }
+            // GitHub Pages serves /page and /page.html as duplicates — force .html canonical
+            if (path.length > 1 && !path.endsWith('/') && path.indexOf('.') === -1) {
+                location.replace(path + '.html' + location.search + location.hash);
+            }
+        })();
+    </script>
+    <meta name="google-adsense-account" content="ca-pub-2509436669190309">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <title>Add APPROVED, PAID, RECEIVED &amp; CONFIDENTIAL Stamps | Online Stamp Doc</title>
+    <meta name="description" content="Place APPROVED, PAID, RECEIVED, CONFIDENTIAL, DRAFT, or VOID on a PDF or image in your browser. Free, private, and no file upload.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://onlinestampdoc.com/approved-paid-stamp.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Online Stamp Doc">
+    <meta property="og:title" content="Add APPROVED, PAID, RECEIVED &amp; CONFIDENTIAL Stamps | Online Stamp Doc">
+    <meta property="og:description" content="Place APPROVED, PAID, RECEIVED, CONFIDENTIAL, DRAFT, or VOID on a PDF or image in your browser. Free, private, and no file upload.">
+    <meta property="og:url" content="https://onlinestampdoc.com/approved-paid-stamp.html">
+    <meta property="og:image" content="https://onlinestampdoc.com/og-stamp.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Online Stamp Doc — stamp PDFs privately in your browser">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Add APPROVED, PAID, RECEIVED &amp; CONFIDENTIAL Stamps | Online Stamp Doc">
+    <meta name="twitter:description" content="Place APPROVED, PAID, RECEIVED, CONFIDENTIAL, DRAFT, or VOID on a PDF or image in your browser. Free, private, and no file upload.">
+    <meta name="twitter:image" content="https://onlinestampdoc.com/og-stamp.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://onlinestampdoc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://onlinestampdoc.com/tools.html#stamp-guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Approved and paid",
+          "item": "https://onlinestampdoc.com/approved-paid-stamp.html"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which status words are one tap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PAID, APPROVED, CONFIDENTIAL, URGENT, RECEIVED, COPY, DRAFT, and VOID. Any other word, such as DUE or FILED, is typed into Center word or the rectangle main line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does PAID mean the invoice was actually paid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if you say so. The stamp is a picture. It does not check a bank, a ledger, or a payment processor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from a watermark?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A stamp is one mark you drag to a spot. The watermark tool repeats text across each page, usually on a diagonal. Use a watermark when every page needs the same warning, and a stamp when one corner should carry the status."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add today's date under RECEIVED?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The circular stamp has a Date / bottom field, up to 20 characters. The separate Date Stamp page builds a round RECEIVED or PAID seal and downloads it as a PNG."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the stamp hide the numbers underneath?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It will if you drop it on top of them. Drag it to a margin, lower the opacity under More options, or shrink it with the corner handle before you export."
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "APPROVED, PAID, and RECEIVED Stamp Maker",
+      "url": "https://onlinestampdoc.com/approved-paid-stamp.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "browserRequirements": "Requires a modern browser with JavaScript. Files are processed on the device.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Place APPROVED, PAID, RECEIVED, CONFIDENTIAL, DRAFT, or VOID on a PDF or image in your browser. Free, private, and no file upload.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Online Stamp Doc",
+        "url": "https://onlinestampdoc.com/"
+      }
+    }
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="styles.css?v=20261218d">
+    <script src="ads-consent.js?v=20261218d" defer></script>
+</head>
+<body class="guide-page">
+    <header class="app-header">
+        <a href="/" class="logo" style="text-decoration: none;">
+            <i class="fa-solid fa-stamp"></i>
+            <span>Online Stamp Doc</span>
+        </a>
+    </header>
+    <main class="app-main">
+        <article class="page-content">
+            <nav class="guide-crumbs" aria-label="Breadcrumb">
+                <a href="/">Home</a> / <a href="tools.html#stamp-guides">Guides</a> / <span>Approved and paid</span>
+            </nav>
+            <h1>Add APPROVED, PAID, RECEIVED, or CONFIDENTIAL stamps to a PDF</h1>
+            <p class="guide-meta"><span>Updated December 2026</span><span>Online Stamp Doc</span></p>
+
+            <p>Offices still stamp a page because a single red word settles an argument faster than a paragraph. APPROVED tells the next person the spend can proceed. PAID tells them not to chase the invoice. RECEIVED tells them the packet arrived. CONFIDENTIAL tells them not to forward it casually. Online Stamp Doc already has those words as templates. This guide is about choosing the right one, putting it where it does not wreck the page, and understanding what the mark does and does not prove.</p>
+            <p>Everything happens in the browser. You do not create an account, and the PDF or image is not uploaded. The longer, click-by-click version of exporting is <a href="guide-how-to-stamp-pdf.html">how to add a stamp to a PDF online without uploading</a>. If the document is specifically an invoice, the placement notes on the <a href="invoice-stamp-maker.html">invoice stamp maker</a> matter more than a generic corner.</p>
+
+            <h2>The words on the Stamp Maker</h2>
+            <p>On the first step, under “Or tap a ready-made word”, the buttons are PAID, APPROVED, CONFIDENTIAL, URGENT, RECEIVED, COPY, DRAFT, and VOID. Tapping one fills the circular stamp: the word becomes the center, and you can still edit the ring and the date line. The center field stops at 15 characters, which is enough for every word in that list.</p>
+            <p>DUE, FILED, ORIGINAL, and SAMPLE are not buttons. Type them. SAMPLE and a few cousins are discussed on the <a href="confidential-draft-stamp.html">confidential and draft stamp page</a>, including when a full-page watermark is the better warning. FILED belongs with a date if you are marking a packet you kept, not if you are claiming a court accepted it.</p>
+            <ul>
+                <li><strong>PAID</strong> — red is the color people expect. Put the payment date on the bottom line, not a guess you hope to fix later. The stamp does not talk to your bank.</li>
+                <li><strong>APPROVED</strong> — blue or black reads as a decision rather than an alarm. Add the initials or the date in the bottom line if more than one person might approve.</li>
+                <li><strong>RECEIVED</strong> — pair it with the day you actually got the document. The <a href="date-stamp.html">date stamp tool</a> builds a round RECEIVED, PAID, APPROVED, or FILED seal and downloads a PNG if you are not ready to mark a PDF yet.</li>
+                <li><strong>CONFIDENTIAL</strong> — a corner stamp is a reminder. It is not encryption. For text that must be unreadable, black it out with <a href="redact-pdf.html">Redact PDF</a>.</li>
+                <li><strong>URGENT</strong> — useful on a cover page, noisy on every attachment. Stamp the first page and turn “Stamp this page” off for the rest.</li>
+                <li><strong>COPY, DRAFT, VOID</strong> — these stop someone treating a printout as the original. VOID across a signature can also make the signature unreadable, which is sometimes what you want and sometimes a mistake. Look before you export.</li>
+            </ul>
+
+            <h2>Place the stamp so the page still works</h2>
+            <ol>
+                <li>Tap the template word. Change the ring if “AUTHORIZED SIGNATURE • OFFICIAL •” is not what you want. A status stamp often looks cleaner with a short ring such as the department name, or with the ring cleared if you only want the word and a date.</li>
+                <li>Pick red for PAID, VOID, or URGENT. Pick blue or black for APPROVED and RECEIVED. Teal is available if red clashes with a logo that is already red.</li>
+                <li>Click Next: Stamp Document and drop the PDF, JPG, or PNG (max 10MB). Password-protected files do not open.</li>
+                <li>Drag the mark into a margin, a blank box on a form, or above the signature — not across the amount, the barcode, or the account number. Resize with the corner handle. Rotate only when the page design expects a tilted stamp; a straight word is easier to read.</li>
+                <li>If the ink is too heavy, open More options before you leave the designer and lower opacity. You can also turn on Realistic ink effect if a perfectly smooth circle looks out of place on a scan.</li>
+                <li>For a packet, walk the pages. Leave the stamp on the cover and switch it off where it would repeat over tables. Then click Export Stamped Document.</li>
+            </ol>
+            <p>One export carries one design. An invoice that needs both PAID and a company seal takes two passes: export the first stamp, then open that file and add the second. The <a href="company-stamp-maker.html">company stamp maker</a> covers the seal itself. A typed sentence such as “Approved by accounts, 2 March” is not a seal; use <a href="add-text-pdf.html">Add Text to PDF</a> for that line.</p>
+
+            <h2>Stamp or watermark</h2>
+            <p>The <a href="watermark-pdf.html">PDF watermark</a> tool writes the same word across every page, faint and usually diagonal. Choose it for DRAFT or CONFIDENTIAL when you want the warning to survive someone printing page 7 on its own. Choose a stamp when the status belongs to a spot: the approval box, the “office use” square, the corner of a receipt. Watermarks are harder to overlook and easier to obscure a paragraph. Stamps are precise and easier to put in the wrong place if you do not look at the preview.</p>
+            <p>On a photo rather than a PDF, the same Stamp Maker accepts JPG and PNG. A repeated word on a picture is the <a href="watermark-image.html">image watermark</a> tool. A round seal on a photo of a paper form is still the Stamp Maker.</p>
+
+            <h2>Honest limits</h2>
+            <p>A graphic stamp is not an electronic signature under every law, and it is not a payment record. If a client, an auditor, or a court needs a qualified signature or a bank receipt, the stamp does not replace those. It also does not update itself. The date you type is the date that stays in the file. Back-dating a PAID mark to mislead someone is your decision and your risk; the tool will not stop you, and it will not certify you.</p>
+            <p>Presets under More options remember a design in this browser only. Clearing site data clears them. If the export fails or the preview is blank, email <a href="mailto:support@onlinestampdoc.com">support@onlinestampdoc.com</a> with the browser name and what you saw. Do not send the invoice.</p>
+
+            <section class="guide-faq" id="faq" aria-labelledby="faq-heading">
+                <h2 id="faq-heading">Questions people ask</h2>
+                <h3>Which status words are one tap?</h3>
+                <p>PAID, APPROVED, CONFIDENTIAL, URGENT, RECEIVED, COPY, DRAFT, and VOID. Any other word, such as DUE or FILED, is typed into Center word or the rectangle main line.</p>
+                <h3>Does PAID mean the invoice was actually paid?</h3>
+                <p>Only if you say so. The stamp is a picture. It does not check a bank, a ledger, or a payment processor.</p>
+                <h3>How is this different from a watermark?</h3>
+                <p>A stamp is one mark you drag to a spot. The watermark tool repeats text across each page, usually on a diagonal. Use a watermark when every page needs the same warning, and a stamp when one corner should carry the status.</p>
+                <h3>Can I add today's date under RECEIVED?</h3>
+                <p>Yes. The circular stamp has a Date / bottom field, up to 20 characters. The separate Date Stamp page builds a round RECEIVED or PAID seal and downloads it as a PNG.</p>
+                <h3>Will the stamp hide the numbers underneath?</h3>
+                <p>It will if you drop it on top of them. Drag it to a margin, lower the opacity under More options, or shrink it with the corner handle before you export.</p>
+            </section>
+            <section class="guide-cta" aria-label="Open the stamp maker">
+                <h2>Place a status stamp on your file</h2>
+                <p>The ready-made words are on the Stamp Maker. The file stays on this device.</p>
+                <div class="guide-cta-actions">
+                    <a href="/#tool" class="primary-btn">Open the Stamp Maker</a>
+                    <a href="date-stamp.html" class="secondary-btn">Date stamp tool</a>
+                </div>
+            </section>
+            <h2>Related guides</h2>
+            <div class="usecase-grid">
+                    <a class="usecase-card" href="invoice-stamp-maker.html"><h3>Invoice stamps</h3><p>Where to put PAID so the amount stays visible.</p></a>
+                    <a class="usecase-card" href="confidential-draft-stamp.html"><h3>DRAFT, COPY, and VOID</h3><p>Labels for files that are not final.</p></a>
+                    <a class="usecase-card" href="watermark-pdf.html"><h3>PDF watermark</h3><p>A faint word across every page, instead of one seal.</p></a>
+                    <a class="usecase-card" href="guide-how-to-stamp-pdf.html"><h3>How to stamp a PDF</h3><p>Drag, resize, choose pages, and export.</p></a>
+            </div>
+        </article>
+    </main>
+    <footer class="app-footer">
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="/" class="logo">
+                        <i class="fa-solid fa-stamp"></i>
+                        <span>Online Stamp Doc</span>
+                    </a>
+                    <p>Stamp and edit PDFs in your browser. Private — files never leave your device.</p>
+                </div>
+                <nav class="footer-nav-col" aria-label="Popular tools">
+                    <h4>Popular tools</h4>
+                    <ul>
+                        <li><a href="tools.html">All Tools</a></li>
+                        <li><a href="/">Stamp Maker</a></li>
+                        <li><a href="compress-pdf.html">Compress PDF</a></li>
+                        <li><a href="merge-pdf.html">Merge PDF</a></li>
+                        <li><a href="pdf-to-jpg.html">PDF to JPG</a></li>
+                        <li><a href="sign-pdf.html">Sign PDF</a></li>
+                        <li><a href="add-text-pdf.html">Add Text to PDF</a></li>
+                        <li><a href="compress-image-kb.html">Compress to 20KB</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Company">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Guides">
+                    <h4>Guides</h4>
+                    <ul>
+                        <li><a href="guide-how-to-stamp-pdf.html">How to stamp a PDF</a></li>
+                        <li><a href="company-stamp-maker.html">Company stamp</a></li>
+                        <li><a href="approved-paid-stamp.html">Approved &amp; paid</a></li>
+                        <li><a href="invoice-stamp-maker.html">Invoice stamps</a></li>
+                        <li><a href="notary-official-seal-maker.html">Official seals</a></li>
+                        <li><a href="confidential-draft-stamp.html">Confidential &amp; draft</a></li>
+                        <li><a href="guide-business-stamps.html">Business stamps</a></li>
+                        <li><a href="guide-security.html">Security</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav-col" aria-label="Legal">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><button type="button" class="cookie-settings-link" id="footer-cookie-settings">Cookie settings</button></li>
+                    </ul>
+                </nav>
+            </div>
+            <nav class="footer-all-tools" aria-label="All tools">
+                <h4>All tools</h4>
+                <ul>
+                    <li><a href="/">Stamp Maker</a></li><li><a href="watermark-pdf.html">Watermark</a></li><li><a href="sign-pdf.html">Sign PDF</a></li><li><a href="date-stamp.html">Date Stamp</a></li><li><a href="merge-pdf.html">Merge PDF</a></li><li><a href="split-pdf.html">Split PDF</a></li><li><a href="compress-pdf.html">Compress PDF</a></li><li><a href="delete-pdf-pages.html">Delete Pages</a></li><li><a href="organize-pdf.html">Organize PDF</a></li><li><a href="extract-pdf-text.html">Extract Text</a></li><li><a href="crop-pdf.html">Crop PDF</a></li><li><a href="header-footer-pdf.html">Header Footer</a></li><li><a href="pdf-to-jpg.html">PDF to JPG</a></li><li><a href="image-to-pdf.html">Image to PDF</a></li><li><a href="jpg-to-pdf.html">JPG to PDF</a></li><li><a href="png-to-pdf.html">PNG to PDF</a></li><li><a href="passport-photo.html">Passport Photo</a></li><li><a href="rotate-pdf.html">Rotate PDF</a></li><li><a href="page-numbers-pdf.html">Page Numbers</a></li><li><a href="pdf-to-png.html">PDF to PNG</a></li><li><a href="grayscale-pdf.html">Grayscale PDF</a></li><li><a href="reverse-pdf.html">Reverse PDF</a></li><li><a href="text-to-pdf.html">Text to PDF</a></li><li><a href="add-blank-pages.html">Blank Pages</a></li><li><a href="resize-pdf.html">Resize PDF</a></li><li><a href="pdf-to-zip.html">PDF to ZIP</a></li><li><a href="remove-pdf-metadata.html">Remove Metadata</a></li><li><a href="nup-pdf.html">2-Up PDF</a></li><li><a href="flip-pdf.html">Flip PDF</a></li><li><a href="compress-image.html">Compress Image</a></li><li><a href="resize-image.html">Resize Image</a></li><li><a href="png-to-jpg.html">PNG to JPG</a></li><li><a href="jpg-to-png.html">JPG to PNG</a></li><li><a href="webp-to-pdf.html">WEBP to PDF</a></li><li><a href="heic-to-jpg.html">HEIC to JPG</a></li><li><a href="heic-to-pdf.html">HEIC to PDF</a></li><li><a href="extract-pdf-images.html">Extract Images</a></li><li><a href="webp-to-jpg.html">WEBP to JPG</a></li><li><a href="image-to-webp.html">Image to WEBP</a></li><li><a href="crop-image.html">Crop Image</a></li><li><a href="rotate-image.html">Rotate Image</a></li><li><a href="flip-image.html">Flip Image</a></li><li><a href="scan-to-pdf.html">Scan to PDF</a></li><li><a href="split-pdf-pages.html">PDF to Single Pages</a></li><li><a href="redact-pdf.html">Redact PDF</a></li><li><a href="add-text-pdf.html">Add Text to PDF</a></li><li><a href="fill-pdf.html">Fill PDF Form</a></li><li><a href="compress-image-kb.html">Compress to 20KB</a></li><li><a href="watermark-image.html">Watermark Image</a></li><li><a href="avif-to-jpg.html">AVIF to JPG</a></li>
+                </ul>
+            </nav>
+            <p class="footer-copy">&copy; 2026 Online Stamp Doc</p>
+        </div>
+    </footer>
+</body>
+</html>
